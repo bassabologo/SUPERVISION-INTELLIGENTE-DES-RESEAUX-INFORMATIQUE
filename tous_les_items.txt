@@ -1,0 +1,861 @@
+
+=== Zabbix server (hostid: 10084) ===
+ID: 42227 | Nom: Host name of Zabbix agent running | Cle: agent.hostname | Derniere valeur: Zabbix server
+ID: 42237 | Nom: Zabbix agent ping | Cle: agent.ping | Derniere valeur: 1
+ID: 42250 | Nom: Version of Zabbix agent running | Cle: agent.version | Derniere valeur: 7.4.9
+ID: 42251 | Nom: Maximum number of open file descriptors | Cle: kernel.maxfiles | Derniere valeur: 197045
+ID: 42252 | Nom: Maximum number of processes | Cle: kernel.maxproc | Derniere valeur: 4194304
+ID: 69523 | Nom: Interface eth0: Inbound packets discarded | Cle: net.if.in["eth0",dropped] | Derniere valeur: 0
+ID: 69524 | Nom: Interface eth0: Inbound packets with errors | Cle: net.if.in["eth0",errors] | Derniere valeur: 0
+ID: 69525 | Nom: Interface eth0: Bits received | Cle: net.if.in["eth0"] | Derniere valeur: 6688
+ID: 69526 | Nom: Interface eth0: Outbound packets discarded | Cle: net.if.out["eth0",dropped] | Derniere valeur: 0
+ID: 69527 | Nom: Interface eth0: Outbound packets with errors | Cle: net.if.out["eth0",errors] | Derniere valeur: 0
+ID: 69528 | Nom: Interface eth0: Bits sent | Cle: net.if.out["eth0"] | Derniere valeur: 4920
+ID: 42253 | Nom: Number of processes | Cle: proc.num | Derniere valeur: 189
+ID: 42254 | Nom: Number of running processes | Cle: proc.num[,,run] | Derniere valeur: 1
+ID: 42255 | Nom: System boot time | Cle: system.boottime | Derniere valeur: 1785197023
+ID: 42256 | Nom: Interrupts per second | Cle: system.cpu.intr | Derniere valeur: 555.7541201572703
+ID: 42259 | Nom: Load average (15m avg) | Cle: system.cpu.load[all,avg15] | Derniere valeur: 0.18
+ID: 42249 | Nom: Load average (1m avg) | Cle: system.cpu.load[all,avg1] | Derniere valeur: 0.14
+ID: 42257 | Nom: Load average (5m avg) | Cle: system.cpu.load[all,avg5] | Derniere valeur: 0.23
+ID: 42260 | Nom: Number of CPUs | Cle: system.cpu.num | Derniere valeur: 2
+ID: 42261 | Nom: Context switches per second | Cle: system.cpu.switches | Derniere valeur: 1025.90794852409
+ID: 42269 | Nom: CPU utilization | Cle: system.cpu.util | Derniere valeur: 4.777259000000001
+ID: 42262 | Nom: CPU guest time | Cle: system.cpu.util[,guest] | Derniere valeur: 0
+ID: 42263 | Nom: CPU guest nice time | Cle: system.cpu.util[,guest_nice] | Derniere valeur: 0
+ID: 42264 | Nom: CPU idle time | Cle: system.cpu.util[,idle] | Derniere valeur: 95.222741
+ID: 42265 | Nom: CPU interrupt time | Cle: system.cpu.util[,interrupt] | Derniere valeur: 1.136846
+ID: 42258 | Nom: CPU iowait time | Cle: system.cpu.util[,iowait] | Derniere valeur: 0.339501
+ID: 42248 | Nom: CPU nice time | Cle: system.cpu.util[,nice] | Derniere valeur: 0
+ID: 42247 | Nom: CPU softirq time | Cle: system.cpu.util[,softirq] | Derniere valeur: 0.19513
+ID: 42246 | Nom: CPU steal time | Cle: system.cpu.util[,steal] | Derniere valeur: 0.229066
+ID: 42229 | Nom: CPU system time | Cle: system.cpu.util[,system] | Derniere valeur: 0.983551
+ID: 42230 | Nom: CPU user time | Cle: system.cpu.util[,user] | Derniere valeur: 1.966935
+ID: 42231 | Nom: System name | Cle: system.hostname | Derniere valeur: appliance
+ID: 42232 | Nom: System local time | Cle: system.localtime | Derniere valeur: 1785198652
+ID: 42233 | Nom: Operating system architecture | Cle: system.sw.arch | Derniere valeur: x86_64
+ID: 42234 | Nom: Operating system | Cle: system.sw.os | Derniere valeur: Linux version 4.18.0-553.115.1.el8_10.x86_64 (mockbuild@iad1-prod-build001.bld.equ.rockylinux.org) (gcc version 8.5.0 20210514 (Red Hat 8.5.0-28) (GCC)) #1 SMP Thu Apr 2 22:16:02 UTC 2026
+ID: 42235 | Nom: Number of installed packages | Cle: system.sw.packages.get | Derniere valeur: 363
+ID: 42228 | Nom: Free swap space | Cle: system.swap.size[,free] | Derniere valeur: 0
+ID: 42236 | Nom: Free swap space in % | Cle: system.swap.size[,pfree] | Derniere valeur: 100
+ID: 42238 | Nom: Total swap space | Cle: system.swap.size[,total] | Derniere valeur: 0
+ID: 42239 | Nom: System description | Cle: system.uname | Derniere valeur: Linux appliance 4.18.0-553.115.1.el8_10.x86_64 #1 SMP Thu Apr 2 22:16:02 UTC 2026 x86_64
+ID: 42240 | Nom: System uptime | Cle: system.uptime | Derniere valeur: 1668
+ID: 42241 | Nom: Number of logged in users | Cle: system.users.num | Derniere valeur: 1
+ID: 69540 | Nom: vda: Disk average queue size (avgqu-sz) | Cle: vfs.dev.queue_size[vda] | Derniere valeur: 0.03406629663855258
+ID: 69532 | Nom: vda: Disk read request avg waiting time (r_await) | Cle: vfs.dev.read.await[vda] | Derniere valeur: 0
+ID: 69539 | Nom: vda: Disk read rate | Cle: vfs.dev.read.rate[vda] | Derniere valeur: 0
+ID: 69538 | Nom: vda: Disk read time (rate) | Cle: vfs.dev.read.time.rate[vda] | Derniere valeur: 0
+ID: 69537 | Nom: vda: Disk utilization | Cle: vfs.dev.util[vda] | Derniere valeur: 2.359974365958437
+ID: 69533 | Nom: vda: Disk write request avg waiting time (w_await) | Cle: vfs.dev.write.await[vda] | Derniere valeur: 1.3921568627450982
+ID: 69536 | Nom: vda: Disk write rate | Cle: vfs.dev.write.rate[vda] | Derniere valeur: 23.43307880323137
+ID: 69535 | Nom: vda: Disk write time (rate) | Cle: vfs.dev.write.time.rate[vda] | Derniere valeur: 0.034082963124187876
+ID: 42242 | Nom: Checksum of /etc/passwd | Cle: vfs.file.cksum[/etc/passwd,sha256] | Derniere valeur: 09d7ba949c5b13e4634be1424c2c35f6bb8f911998133a731b8c9e75ef6b0e94
+ID: 69529 | Nom: Interface eth0: Operational status | Cle: vfs.file.contents["/sys/class/net/eth0/operstate"] | Derniere valeur: 6
+ID: 69530 | Nom: Interface eth0: Speed | Cle: vfs.file.contents["/sys/class/net/eth0/speed"] | Derniere valeur: 0
+ID: 69531 | Nom: Interface eth0: Interface type | Cle: vfs.file.contents["/sys/class/net/eth0/type"] | Derniere valeur: 1
+ID: 69534 | Nom: vda: Get stats | Cle: vfs.file.contents[/sys/block/vda/stat] | Derniere valeur: 
+ID: 69501 | Nom: FS [/]: Inodes: Free, in % | Cle: vfs.fs.dependent.inode[/,pfree] | Derniere valeur: 98.800373
+ID: 69522 | Nom: FS [/boot]: Inodes: Free, in % | Cle: vfs.fs.dependent.inode[/boot,pfree] | Derniere valeur: 99.041748
+ID: 69508 | Nom: FS [/tmp]: Inodes: Free, in % | Cle: vfs.fs.dependent.inode[/tmp,pfree] | Derniere valeur: 99.996948
+ID: 69515 | Nom: FS [/var/lib/mysql]: Inodes: Free, in % | Cle: vfs.fs.dependent.inode[/var/lib/mysql,pfree] | Derniere valeur: 99.982318
+ID: 69500 | Nom: FS [/]: Space: Available | Cle: vfs.fs.dependent.size[/,free] | Derniere valeur: 3236421632
+ID: 69499 | Nom: FS [/]: Space: Used, in % | Cle: vfs.fs.dependent.size[/,pused] | Derniere valeur: 24.461767
+ID: 69498 | Nom: FS [/]: Space: Total | Cle: vfs.fs.dependent.size[/,total] | Derniere valeur: 4284481536
+ID: 69497 | Nom: FS [/]: Space: Used | Cle: vfs.fs.dependent.size[/,used] | Derniere valeur: 1048059904
+ID: 69521 | Nom: FS [/boot]: Space: Available | Cle: vfs.fs.dependent.size[/boot,free] | Derniere valeur: 421036032
+ID: 69520 | Nom: FS [/boot]: Space: Used, in % | Cle: vfs.fs.dependent.size[/boot,pused] | Derniere valeur: 11.041878
+ID: 69519 | Nom: FS [/boot]: Space: Total | Cle: vfs.fs.dependent.size[/boot,total] | Derniere valeur: 510873600
+ID: 69518 | Nom: FS [/boot]: Space: Used | Cle: vfs.fs.dependent.size[/boot,used] | Derniere valeur: 52260864
+ID: 69507 | Nom: FS [/tmp]: Space: Available | Cle: vfs.fs.dependent.size[/tmp,free] | Derniere valeur: 1021894656
+ID: 69506 | Nom: FS [/tmp]: Space: Used, in % | Cle: vfs.fs.dependent.size[/tmp,pused] | Derniere valeur: 3.89007
+ID: 69505 | Nom: FS [/tmp]: Space: Total | Cle: vfs.fs.dependent.size[/tmp,total] | Derniere valeur: 1063256064
+ID: 69504 | Nom: FS [/tmp]: Space: Used | Cle: vfs.fs.dependent.size[/tmp,used] | Derniere valeur: 41361408
+ID: 69514 | Nom: FS [/var/lib/mysql]: Space: Available | Cle: vfs.fs.dependent.size[/var/lib/mysql,free] | Derniere valeur: 3684651008
+ID: 69513 | Nom: FS [/var/lib/mysql]: Space: Used, in % | Cle: vfs.fs.dependent.size[/var/lib/mysql,pused] | Derniere valeur: 23.543146
+ID: 69512 | Nom: FS [/var/lib/mysql]: Space: Total | Cle: vfs.fs.dependent.size[/var/lib/mysql,total] | Derniere valeur: 4819255296
+ID: 69511 | Nom: FS [/var/lib/mysql]: Space: Used | Cle: vfs.fs.dependent.size[/var/lib/mysql,used] | Derniere valeur: 1134604288
+ID: 69495 | Nom: FS [/]: Get data | Cle: vfs.fs.dependent[/,data] | Derniere valeur: {"fsname":"/","options":"rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota","bytes":{"used":1048059904,"free":3236421632,"total":4284481536,"pused":24.461767,"pfree":75.538233},"fstype":"xfs","inodes":{"used":25158,"free":2071994,"total":2097152,"pused":1.199627,"pfree":98.800373}}
+ID: 69496 | Nom: FS [/]: Option: Read-only | Cle: vfs.fs.dependent[/,readonly] | Derniere valeur: 0
+ID: 69516 | Nom: FS [/boot]: Get data | Cle: vfs.fs.dependent[/boot,data] | Derniere valeur: {"fsname":"/boot","options":"rw,relatime","bytes":{"used":52260864,"free":421036032,"total":510873600,"pused":11.041878,"pfree":88.958122},"fstype":"ext4","inodes":{"used":314,"free":32454,"total":32768,"pused":0.958252,"pfree":99.041748}}
+ID: 69517 | Nom: FS [/boot]: Option: Read-only | Cle: vfs.fs.dependent[/boot,readonly] | Derniere valeur: 0
+ID: 69502 | Nom: FS [/tmp]: Get data | Cle: vfs.fs.dependent[/tmp,data] | Derniere valeur: {"fsname":"/tmp","options":"rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota","bytes":{"used":41361408,"free":1021894656,"total":1063256064,"pused":3.89007,"pfree":96.10993},"fstype":"xfs","inodes":{"used":16,"free":524272,"total":524288,"pused":0.003052,"pfree":99.996948}}
+ID: 69503 | Nom: FS [/tmp]: Option: Read-only | Cle: vfs.fs.dependent[/tmp,readonly] | Derniere valeur: 0
+ID: 69509 | Nom: FS [/var/lib/mysql]: Get data | Cle: vfs.fs.dependent[/var/lib/mysql,data] | Derniere valeur: {"fsname":"/var/lib/mysql","options":"rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota","bytes":{"used":1134604288,"free":3684651008,"total":4819255296,"pused":23.543146,"pfree":76.456854},"fstype":"xfs","inodes":{"used":417,"free":2357855,"total":2358272,"pused":0.017682,"pfree":99.982318}}
+ID: 69510 | Nom: FS [/var/lib/mysql]: Option: Read-only | Cle: vfs.fs.dependent[/var/lib/mysql,readonly] | Derniere valeur: 0
+ID: 44437 | Nom: Get filesystems | Cle: vfs.fs.get | Derniere valeur: 
+ID: 42243 | Nom: Available memory | Cle: vm.memory.size[available] | Derniere valeur: 919482368
+ID: 42244 | Nom: Available memory in % | Cle: vm.memory.size[pavailable] | Derniere valeur: 44.502133
+ID: 42245 | Nom: Total memory | Cle: vm.memory.size[total] | Derniere valeur: 2066153472
+ID: 42270 | Nom: Memory utilization | Cle: vm.memory.utilization | Derniere valeur: 55.497867
+ID: 39805 | Nom: Zabbix stats cluster | Cle: zabbix[cluster,discovery,nodes] | Derniere valeur: 
+ID: 44788 | Nom: Connector queue | Cle: zabbix[connector_queue] | Derniere valeur: 0
+ID: 45497 | Nom: Discovery queue | Cle: zabbix[discovery_queue] | Derniere valeur: 0
+ID: 42266 | Nom: Zabbix agent availability | Cle: zabbix[host,agent,available] | Derniere valeur: 1
+ID: 28534 | Nom: LLD queue | Cle: zabbix[lld_queue] | Derniere valeur: 0
+ID: 51786 | Nom: Zabbix preprocessing | Cle: zabbix[preprocessing] | Derniere valeur: 
+ID: 28249 | Nom: Preprocessing queue | Cle: zabbix[preprocessing_queue] | Derniere valeur: 0
+ID: 68778 | Nom: Preprocessing direct throughput | Cle: zabbix[preprocessing_throughput_direct] | Derniere valeur: 0
+ID: 51791 | Nom: Preprocessing queued throughput | Cle: zabbix[preprocessing_throughput_queued] | Derniere valeur: 532.0538264626863
+ID: 68779 | Nom: Preprocessing direct VPS | Cle: zabbix[preprocessing_vps_direct] | Derniere valeur: 0
+ID: 68780 | Nom: Preprocessing queued VPS | Cle: zabbix[preprocessing_vps_queued] | Derniere valeur: 1.3145759770611187
+ID: 45517 | Nom: Utilization of agent poller data collector processes, in % | Cle: zabbix[process,agent poller,avg,busy] | Derniere valeur: 0.033863867253640365
+ID: 25371 | Nom: Utilization of alert manager internal processes, in % | Cle: zabbix[process,alert manager,avg,busy] | Derniere valeur: 0.01691188905800778
+ID: 29823 | Nom: Utilization of alert syncer internal processes, in % | Cle: zabbix[process,alert syncer,avg,busy] | Derniere valeur: 0.016914749661705007
+ID: 23252 | Nom: Utilization of alerter internal processes, in % | Cle: zabbix[process,alerter,avg,busy] | Derniere valeur: 0
+ID: 33026 | Nom: Utilization of availability manager internal processes, in % | Cle: zabbix[process,availability manager,avg,busy] | Derniere valeur: 0.01667500416875104
+ID: 47460 | Nom: Utilization of browser poller data collector processes, in % | Cle: zabbix[process,browser poller,avg,busy] | Derniere valeur: 0
+ID: 47461 | Nom: Utilization of configuration syncer worker internal processes, in % | Cle: zabbix[process,configuration syncer worker,avg,busy] | Derniere valeur: 0
+ID: 23253 | Nom: Utilization of configuration syncer internal processes, in % | Cle: zabbix[process,configuration syncer,avg,busy] | Derniere valeur: 0.47209576799865116
+ID: 44789 | Nom: Utilization of connector manager internal processes, in % | Cle: zabbix[process,connector manager,avg,busy] | Derniere valeur: 0
+ID: 44790 | Nom: Utilization of connector worker internal processes, in % | Cle: zabbix[process,connector worker,avg,busy] | Derniere valeur: 0
+ID: 45498 | Nom: Utilization of discovery manager internal processes, in % | Cle: zabbix[process,discovery manager,avg,busy] | Derniere valeur: 0
+ID: 45499 | Nom: Utilization of discovery worker internal processes, in % | Cle: zabbix[process,discovery worker,avg,busy] | Derniere valeur: 0
+ID: 23256 | Nom: Utilization of escalator internal processes, in % | Cle: zabbix[process,escalator,avg,busy] | Derniere valeur: 0.016926201760324982
+ID: 33027 | Nom: Utilization of history poller internal processes, in % | Cle: zabbix[process,history poller,avg,busy] | Derniere valeur: 0
+ID: 23257 | Nom: Utilization of history syncer internal processes, in % | Cle: zabbix[process,history syncer,avg,busy] | Derniere valeur: 0.21568129916264908
+ID: 23258 | Nom: Utilization of housekeeper internal processes, in % | Cle: zabbix[process,housekeeper,avg,busy] | Derniere valeur: 0
+ID: 45518 | Nom: Utilization of http agent poller data collector processes, in % | Cle: zabbix[process,http agent poller,avg,busy] | Derniere valeur: 0
+ID: 23259 | Nom: Utilization of http poller data collector processes, in % | Cle: zabbix[process,http poller,avg,busy] | Derniere valeur: 0
+ID: 23260 | Nom: Utilization of icmp pinger data collector processes, in % | Cle: zabbix[process,icmp pinger,avg,busy] | Derniere valeur: 6.9879518072289155
+ID: 47462 | Nom: Utilization of internal poller data collector processes, in % | Cle: zabbix[process,internal poller,avg,busy] | Derniere valeur: 0
+ID: 25367 | Nom: Utilization of ipmi manager internal processes, in % | Cle: zabbix[process,ipmi manager,avg,busy] | Derniere valeur: 0
+ID: 23261 | Nom: Utilization of ipmi poller data collector processes, in % | Cle: zabbix[process,ipmi poller,avg,busy] | Derniere valeur: 0
+ID: 23262 | Nom: Utilization of java poller data collector processes, in % | Cle: zabbix[process,java poller,avg,busy] | Derniere valeur: 0.003387074922097277
+ID: 28536 | Nom: Utilization of LLD manager internal processes, in % | Cle: zabbix[process,lld manager,avg,busy] | Derniere valeur: 0
+ID: 28538 | Nom: Utilization of LLD worker internal processes, in % | Cle: zabbix[process,lld worker,avg,busy] | Derniere valeur: 0
+ID: 39823 | Nom: Utilization of ODBC poller data collector processes, in % | Cle: zabbix[process,odbc poller,avg,busy] | Derniere valeur: 0
+ID: 23264 | Nom: Utilization of poller data collector processes, in % | Cle: zabbix[process,poller,avg,busy] | Derniere valeur: 0
+ID: 25667 | Nom: Utilization of preprocessing manager internal processes, in % | Cle: zabbix[process,preprocessing manager,avg,busy] | Derniere valeur: 0.017041581458759374
+ID: 25668 | Nom: Utilization of preprocessing worker internal processes, in % | Cle: zabbix[process,preprocessing worker,avg,busy] | Derniere valeur: 0
+ID: 47463 | Nom: Utilization of proxy group manager internal processes, in % | Cle: zabbix[process,proxy group manager,avg,busy] | Derniere valeur: 0
+ID: 23265 | Nom: Utilization of proxy poller data collector processes, in % | Cle: zabbix[process,proxy poller,avg,busy] | Derniere valeur: 0
+ID: 34319 | Nom: Utilization of report manager internal processes, in % | Cle: zabbix[process,report manager,avg,busy] | Derniere valeur: 0
+ID: 34318 | Nom: Utilization of report writer internal processes, in % | Cle: zabbix[process,report writer,avg,busy] | Derniere valeur: 0
+ID: 23266 | Nom: Utilization of self-monitoring internal processes, in % | Cle: zabbix[process,self-monitoring,avg,busy] | Derniere valeur: 0
+ID: 35277 | Nom: Utilization of service manager internal processes, in % | Cle: zabbix[process,service manager,avg,busy] | Derniere valeur: 0
+ID: 46048 | Nom: Utilization of snmp poller data collector processes, in % | Cle: zabbix[process,snmp poller,avg,busy] | Derniere valeur: 0.06779661016949153
+ID: 23267 | Nom: Utilization of snmp trapper data collector processes, in % | Cle: zabbix[process,snmp trapper,avg,busy] | Derniere valeur: 0
+ID: 23664 | Nom: Utilization of task manager internal processes, in % | Cle: zabbix[process,task manager,avg,busy] | Derniere valeur: 0
+ID: 23268 | Nom: Utilization of timer internal processes, in % | Cle: zabbix[process,timer,avg,busy] | Derniere valeur: 0
+ID: 23269 | Nom: Utilization of trapper data collector processes, in % | Cle: zabbix[process,trapper,avg,busy] | Derniere valeur: 0.0034094783498124785
+ID: 35275 | Nom: Utilization of trigger housekeeper internal processes, in % | Cle: zabbix[process,trigger housekeeper,avg,busy] | Derniere valeur: 0
+ID: 23270 | Nom: Utilization of unreachable poller data collector processes, in % | Cle: zabbix[process,unreachable poller,avg,busy] | Derniere valeur: 0
+ID: 23328 | Nom: Utilization of vmware collector data collector processes, in % | Cle: zabbix[process,vmware collector,avg,busy] | Derniere valeur: 0
+ID: 47464 | Nom: Zabbix proxy groups stats | Cle: zabbix[proxy group,discovery] | Derniere valeur: 
+ID: 44056 | Nom: Zabbix proxies stats | Cle: zabbix[proxy,discovery] | Derniere valeur: 
+ID: 23271 | Nom: Queue over 10 minutes | Cle: zabbix[queue,10m] | Derniere valeur: 0
+ID: 23272 | Nom: Queue | Cle: zabbix[queue] | Derniere valeur: 0
+ID: 23273 | Nom: Configuration cache, % used | Cle: zabbix[rcache,buffer,pused] | Derniere valeur: 28.130435943603516
+ID: 33024 | Nom: Trend function cache, % of unique requests | Cle: zabbix[tcache,cache,pitems] | Derniere valeur: 0
+ID: 33025 | Nom: Trend function cache, % of misses | Cle: zabbix[tcache,cache,pmisses] | Derniere valeur: 0
+ID: 49297 | Nom: Zabbix server check | Cle: zabbix[triggers] | Derniere valeur: 1
+ID: 23620 | Nom: Value cache, % used | Cle: zabbix[vcache,buffer,pused] | Derniere valeur: 1.9297547893378044
+ID: 23625 | Nom: Value cache hits | Cle: zabbix[vcache,cache,hits] | Derniere valeur: 41.73383429643584
+ID: 23628 | Nom: Value cache misses | Cle: zabbix[vcache,cache,misses] | Derniere valeur: 0
+ID: 23662 | Nom: Value cache operating mode | Cle: zabbix[vcache,cache,mode] | Derniere valeur: 0
+ID: 35276 | Nom: Version | Cle: zabbix[version] | Derniere valeur: 7.4.9
+ID: 23635 | Nom: VMware cache, % used | Cle: zabbix[vmware,buffer,pused] | Derniere valeur: 0
+ID: 46315 | Nom: Number of values synchronized with the database per second | Cle: zabbix[vps,written] | Derniere valeur: 5.668602624711137
+ID: 23274 | Nom: History write cache, % used | Cle: zabbix[wcache,history,pused] | Derniere valeur: 0
+ID: 23275 | Nom: History index cache, % used | Cle: zabbix[wcache,index,pused] | Derniere valeur: 0.4381606029334061
+ID: 23276 | Nom: Trend write cache, % used | Cle: zabbix[wcache,trend,pused] | Derniere valeur: 0.7907867431640625
+ID: 10073 | Nom: Number of processed numeric (float) values per second | Cle: zabbix[wcache,values,float] | Derniere valeur: 2.148967240799462
+ID: 10075 | Nom: Number of processed log values per second | Cle: zabbix[wcache,values,log] | Derniere valeur: 0
+ID: 10078 | Nom: Number of processed not supported values per second | Cle: zabbix[wcache,values,not supported] | Derniere valeur: 0.42304144912299596
+ID: 10074 | Nom: Number of processed character values per second | Cle: zabbix[wcache,values,str] | Derniere valeur: 0
+ID: 10077 | Nom: Number of processed text values per second | Cle: zabbix[wcache,values,text] | Derniere valeur: 0.3553584134354692
+ID: 10076 | Nom: Number of processed numeric (unsigned) values per second | Cle: zabbix[wcache,values,uint] | Derniere valeur: 3.435023628376299
+ID: 23277 | Nom: Number of processed values per second | Cle: zabbix[wcache,values] | Derniere valeur: 5.956464856620018
+
+=== vIOS Router 2hta (hostid: 10781) ===
+ID: 69678 | Nom: ICMP ping | Cle: icmpping | Derniere valeur: 1
+ID: 69679 | Nom: ICMP loss | Cle: icmppingloss | Derniere valeur: 0
+ID: 69680 | Nom: ICMP response time | Cle: icmppingsec | Derniere valeur: 0.014166666666666666
+ID: 69681 | Nom: Cisco IOS: SNMP walk EtherLike-MIB interfaces | Cle: net.if.duplex.walk | Derniere valeur: 
+ID: 69736 | Nom: Interface Gi0/0(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.1] | Derniere valeur: 0
+ID: 69734 | Nom: Interface Gi0/1(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.2] | Derniere valeur: 0
+ID: 69735 | Nom: Interface NV0(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.4] | Derniere valeur: 0
+ID: 69739 | Nom: Interface Gi0/0(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.1] | Derniere valeur: 0
+ID: 69737 | Nom: Interface Gi0/1(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.2] | Derniere valeur: 0
+ID: 69738 | Nom: Interface NV0(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.4] | Derniere valeur: 0
+ID: 69742 | Nom: Interface Gi0/0(): Bits received | Cle: net.if.in[ifHCInOctets.1] | Derniere valeur: 3488
+ID: 69740 | Nom: Interface Gi0/1(): Bits received | Cle: net.if.in[ifHCInOctets.2] | Derniere valeur: 4224
+ID: 69741 | Nom: Interface NV0(): Bits received | Cle: net.if.in[ifHCInOctets.4] | Derniere valeur: 0
+ID: 69745 | Nom: Interface Gi0/0(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.1] | Derniere valeur: 0
+ID: 69743 | Nom: Interface Gi0/1(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.2] | Derniere valeur: 0
+ID: 69744 | Nom: Interface NV0(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.4] | Derniere valeur: 0
+ID: 69748 | Nom: Interface Gi0/0(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.1] | Derniere valeur: 0
+ID: 69746 | Nom: Interface Gi0/1(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.2] | Derniere valeur: 0
+ID: 69747 | Nom: Interface NV0(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.4] | Derniere valeur: 0
+ID: 69751 | Nom: Interface Gi0/0(): Bits sent | Cle: net.if.out[ifHCOutOctets.1] | Derniere valeur: 3544
+ID: 69749 | Nom: Interface Gi0/1(): Bits sent | Cle: net.if.out[ifHCOutOctets.2] | Derniere valeur: 4904
+ID: 69750 | Nom: Interface NV0(): Bits sent | Cle: net.if.out[ifHCOutOctets.4] | Derniere valeur: 0
+ID: 69754 | Nom: Interface Gi0/0(): Speed | Cle: net.if.speed[ifHighSpeed.1] | Derniere valeur: 1000000000
+ID: 69752 | Nom: Interface Gi0/1(): Speed | Cle: net.if.speed[ifHighSpeed.2] | Derniere valeur: 1000000000
+ID: 69753 | Nom: Interface NV0(): Speed | Cle: net.if.speed[ifHighSpeed.4] | Derniere valeur: 0
+ID: 69757 | Nom: Interface Gi0/0(): Operational status | Cle: net.if.status[ifOperStatus.1] | Derniere valeur: 1
+ID: 69755 | Nom: Interface Gi0/1(): Operational status | Cle: net.if.status[ifOperStatus.2] | Derniere valeur: 1
+ID: 69756 | Nom: Interface NV0(): Operational status | Cle: net.if.status[ifOperStatus.4] | Derniere valeur: 1
+ID: 69760 | Nom: Interface Gi0/0(): Interface type | Cle: net.if.type[ifType.1] | Derniere valeur: 6
+ID: 69758 | Nom: Interface Gi0/1(): Interface type | Cle: net.if.type[ifType.2] | Derniere valeur: 6
+ID: 69759 | Nom: Interface NV0(): Interface type | Cle: net.if.type[ifType.4] | Derniere valeur: 1
+ID: 69682 | Nom: Cisco IOS: SNMP walk network interfaces | Cle: net.if.walk | Derniere valeur: 
+ID: 69683 | Nom: Cisco IOS: SNMP walk fans | Cle: sensor.fans.walk | Derniere valeur: 
+ID: 69684 | Nom: Cisco IOS: SNMP walk PSUs | Cle: sensor.psu.walk | Derniere valeur: 
+ID: 69685 | Nom: Cisco IOS: SNMP walk temperature sensors | Cle: sensor.temp.walk | Derniere valeur: 
+ID: 69686 | Nom: SNMP traps (fallback) | Cle: snmptrap.fallback | Derniere valeur: 
+ID: 69687 | Nom: System contact details | Cle: system.contact[sysContact.0] | Derniere valeur: admin@helios.2hta
+ID: 69761 | Nom: #1: CPU utilization | Cle: system.cpu.util[cpmCPUTotal5minRev.1] | Derniere valeur: 15
+ID: 69688 | Nom: Cisco IOS: SNMP walk system CPUs | Cle: system.cpu.walk | Derniere valeur: 
+ID: 69689 | Nom: System description | Cle: system.descr[sysDescr.0] | Derniere valeur: Cisco IOS Software, IOSv Software (VIOS-ADVENTERPRISEK9-M), Version 15.9(3)M6, RELEASE SOFTWARE (fc1)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2022 by Cisco Systems, Inc.
+Compiled Mon 08-Aug-22 15:22 by mcpre
+ID: 69690 | Nom: Hardware model name | Cle: system.hw.model | Derniere valeur: IOSv
+ID: 69691 | Nom: Hardware serial number | Cle: system.hw.serialnumber | Derniere valeur: 97Q5TDCOR9J6Q4LCJOC7W
+ID: 69692 | Nom: Cisco IOS: SNMP walk entity serial numbers | Cle: system.hw.serialnumber.walk | Derniere valeur: 
+ID: 69762 | Nom: IOSv: Hardware serial number | Cle: system.hw.serialnumber[entPhysicalSerialNum.1] | Derniere valeur: 97Q5TDCOR9J6Q4LCJOC7W
+ID: 69693 | Nom: Uptime (hardware) | Cle: system.hw.uptime[hrSystemUptime.0] | Derniere valeur: 0
+ID: 69694 | Nom: System location | Cle: system.location[sysLocation.0] | Derniere valeur: EVE-NG Lab 2HTA
+ID: 69695 | Nom: System name | Cle: system.name | Derniere valeur: Router
+ID: 69696 | Nom: Uptime (network) | Cle: system.net.uptime[sysUpTime.0] | Derniere valeur: 1514
+ID: 69697 | Nom: System object ID | Cle: system.objectid[sysObjectID.0] | Derniere valeur: .1.3.6.1.4.1.9.1.1041
+ID: 69698 | Nom: Operating system | Cle: system.sw.os[sysDescr.0] | Derniere valeur: 15.9(3)M6
+ID: 69731 | Nom: Processor: Free memory | Cle: vm.memory.free[ciscoMemoryPoolFree.1] | Derniere valeur: 259367636
+ID: 69730 | Nom: I/O: Free memory | Cle: vm.memory.free[ciscoMemoryPoolFree.2] | Derniere valeur: 7615056
+ID: 69733 | Nom: Processor: Used memory | Cle: vm.memory.used[ciscoMemoryPoolUsed.1] | Derniere valeur: 82379000
+ID: 69732 | Nom: I/O: Used memory | Cle: vm.memory.used[ciscoMemoryPoolUsed.2] | Derniere valeur: 31182256
+ID: 69729 | Nom: Processor: Memory utilization | Cle: vm.memory.util[vm.memory.util.1] | Derniere valeur: 24.105284828612035
+ID: 69728 | Nom: I/O: Memory utilization | Cle: vm.memory.util[vm.memory.util.2] | Derniere valeur: 80.37220722920185
+ID: 69699 | Nom: Cisco IOS: SNMP walk memory | Cle: vm.memory.walk | Derniere valeur: 
+ID: 69700 | Nom: SNMP agent availability | Cle: zabbix[host,snmp,available] | Derniere valeur: 1
+
+=== FortiGate 2hta (hostid: 10782) ===
+ID: 69763 | Nom: HA config sync | Cle: ha.auto.sync[fgHaAutoSync.0] | Derniere valeur: 2
+ID: 69906 | Nom: HA 1: Anti-virus events | Cle: ha.av.events[fgHaStatsAvCount.1] | Derniere valeur: 0
+ID: 69907 | Nom: HA 1: Bytes processed | Cle: ha.bytes.rate[fgHaStatsByteCount.1] | Derniere valeur: 0
+ID: 69908 | Nom: HA 1: Global checksum | Cle: ha.checksum.global[fgHaStatsGlobalChecksum.1] | Derniere valeur: 00000000000000000000000000000000
+ID: 69764 | Nom: HA cluster group ID | Cle: ha.cluster.group_id[fgHaGroupId.0] | Derniere valeur: 0
+ID: 69765 | Nom: HA cluster group name | Cle: ha.cluster.group_name[fgHaGroupName.0] | Derniere valeur: 
+ID: 69766 | Nom: HA cluster primary override | Cle: ha.cluster.override[fgHaOverride.0] | Derniere valeur: 1
+ID: 69767 | Nom: HA cluster priority | Cle: ha.cluster.priority[fgHaPriority.0] | Derniere valeur: 128
+ID: 69909 | Nom: HA 1: CPU usage | Cle: ha.cpu.usage[fgHaStatsCpuUsage.1] | Derniere valeur: 0
+ID: 69910 | Nom: HA 1: Hostname | Cle: ha.hostname[fgHaStatsHostname.1] | Derniere valeur: 
+ID: 69911 | Nom: HA 1: IPS events | Cle: ha.ips.events[fgHaStatsIdsCount.1] | Derniere valeur: 0
+ID: 69912 | Nom: HA 1: Memory usage | Cle: ha.mem.usage[fgHaStatsMemUsage.1] | Derniere valeur: 0
+ID: 69768 | Nom: SNMP walk HA members | Cle: ha.members.walk | Derniere valeur: 
+ID: 69769 | Nom: HA mode | Cle: ha.mode[fgHaSystemMode.0] | Derniere valeur: 1
+ID: 69913 | Nom: HA 1: Network bandwidth usage | Cle: ha.net.usage[fgHaStatsNetUsage.1] | Derniere valeur: 0
+ID: 69914 | Nom: HA 1: Packets processed | Cle: ha.packets.rate[fgHaStatsPktCount.1] | Derniere valeur: 0
+ID: 69915 | Nom: HA 1: Primary serial number | Cle: ha.primary.serialnumber[fgHaStatsMasterSerial.1] | Derniere valeur: 
+ID: 69770 | Nom: HA load-balancing schedule | Cle: ha.schedule[fgHaSchedule.0] | Derniere valeur: 1
+ID: 69916 | Nom: HA 1: Serial number | Cle: ha.serialnumber[fgHaStatsSerial.1] | Derniere valeur: 
+ID: 69917 | Nom: HA 1: Session count | Cle: ha.session.count[fgHaStatsSesCount.1] | Derniere valeur: 0
+ID: 69918 | Nom: HA 1: Sync status | Cle: ha.sync.status[fgHaStatsSyncStatus.1] | Derniere valeur: 0
+ID: 69771 | Nom: SNMP walk hardware sensors | Cle: hw.sensor.walk | Derniere valeur: 
+ID: 69772 | Nom: ICMP ping | Cle: icmpping | Derniere valeur: 1
+ID: 69773 | Nom: ICMP loss | Cle: icmppingloss | Derniere valeur: 0
+ID: 69774 | Nom: ICMP response time | Cle: icmppingsec | Derniere valeur: 0.008246666666666666
+ID: 69775 | Nom: Blocked intrusions | Cle: ips.blocked[fgIpsIntrusionsBlocked.0] | Derniere valeur: 0
+ID: 69776 | Nom: IPS database version | Cle: ips.database.version[fgSysVersionIps.0] | Derniere valeur: 6.00741(2015-12-01 02:30)
+ID: 69777 | Nom: Detected anomaly based intrusions | Cle: ips.detected.anomaly[fgIpsAnomalyDetections.0] | Derniere valeur: 0
+ID: 69778 | Nom: Detected critical intrusions | Cle: ips.detected.crit[fgIpsCritSevDetections.0] | Derniere valeur: 0
+ID: 69779 | Nom: Detected high intrusions | Cle: ips.detected.high[fgIpsHighSevDetections.0] | Derniere valeur: 0
+ID: 69780 | Nom: Detected info intrusions | Cle: ips.detected.info[fgIpsInfoSevDetections.0] | Derniere valeur: 0
+ID: 69781 | Nom: Detected low intrusions | Cle: ips.detected.low[fgIpsLowSevDetections.0] | Derniere valeur: 0
+ID: 69782 | Nom: Detected medium intrusions | Cle: ips.detected.med[fgIpsMedSevDetections.0] | Derniere valeur: 0
+ID: 69783 | Nom: Detected signature based intrusions | Cle: ips.detected.sign[fgIpsSignatureDetections.0] | Derniere valeur: 0
+ID: 69784 | Nom: Total detected intrusions | Cle: ips.detected.total[fgIpsIntrusionsDetected.0] | Derniere valeur: 0
+ID: 69927 | Nom: Interface port1(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.1] | Derniere valeur: 0
+ID: 69922 | Nom: Interface port2(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.2] | Derniere valeur: 0
+ID: 69925 | Nom: Interface naf.root(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.3] | Derniere valeur: 0
+ID: 69924 | Nom: Interface l2t.root(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.4] | Derniere valeur: 0
+ID: 69923 | Nom: Interface ssl.root(SSL VPN interface): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.5] | Derniere valeur: 0
+ID: 69926 | Nom: Interface fortilink(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.6] | Derniere valeur: 0
+ID: 69933 | Nom: Interface port1(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.1] | Derniere valeur: 0
+ID: 69928 | Nom: Interface port2(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.2] | Derniere valeur: 0
+ID: 69931 | Nom: Interface naf.root(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.3] | Derniere valeur: 0
+ID: 69930 | Nom: Interface l2t.root(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.4] | Derniere valeur: 0
+ID: 69929 | Nom: Interface ssl.root(SSL VPN interface): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.5] | Derniere valeur: 0
+ID: 69932 | Nom: Interface fortilink(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.6] | Derniere valeur: 0
+ID: 69939 | Nom: Interface port1(): Bits received | Cle: net.if.in[ifHCInOctets.1] | Derniere valeur: 2520
+ID: 69934 | Nom: Interface port2(): Bits received | Cle: net.if.in[ifHCInOctets.2] | Derniere valeur: 3312
+ID: 69937 | Nom: Interface naf.root(): Bits received | Cle: net.if.in[ifHCInOctets.3] | Derniere valeur: 0
+ID: 69936 | Nom: Interface l2t.root(): Bits received | Cle: net.if.in[ifHCInOctets.4] | Derniere valeur: 0
+ID: 69935 | Nom: Interface ssl.root(SSL VPN interface): Bits received | Cle: net.if.in[ifHCInOctets.5] | Derniere valeur: 0
+ID: 69938 | Nom: Interface fortilink(): Bits received | Cle: net.if.in[ifHCInOctets.6] | Derniere valeur: 0
+ID: 69945 | Nom: Interface port1(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.1] | Derniere valeur: 0
+ID: 69940 | Nom: Interface port2(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.2] | Derniere valeur: 0
+ID: 69943 | Nom: Interface naf.root(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.3] | Derniere valeur: 0
+ID: 69942 | Nom: Interface l2t.root(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.4] | Derniere valeur: 0
+ID: 69941 | Nom: Interface ssl.root(SSL VPN interface): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.5] | Derniere valeur: 0
+ID: 69944 | Nom: Interface fortilink(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.6] | Derniere valeur: 0
+ID: 69951 | Nom: Interface port1(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.1] | Derniere valeur: 0
+ID: 69946 | Nom: Interface port2(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.2] | Derniere valeur: 0
+ID: 69949 | Nom: Interface naf.root(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.3] | Derniere valeur: 0
+ID: 69948 | Nom: Interface l2t.root(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.4] | Derniere valeur: 0
+ID: 69947 | Nom: Interface ssl.root(SSL VPN interface): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.5] | Derniere valeur: 0
+ID: 69950 | Nom: Interface fortilink(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.6] | Derniere valeur: 0
+ID: 69957 | Nom: Interface port1(): Bits sent | Cle: net.if.out[ifHCOutOctets.1] | Derniere valeur: 2952
+ID: 69952 | Nom: Interface port2(): Bits sent | Cle: net.if.out[ifHCOutOctets.2] | Derniere valeur: 3224
+ID: 69955 | Nom: Interface naf.root(): Bits sent | Cle: net.if.out[ifHCOutOctets.3] | Derniere valeur: 0
+ID: 69954 | Nom: Interface l2t.root(): Bits sent | Cle: net.if.out[ifHCOutOctets.4] | Derniere valeur: 0
+ID: 69953 | Nom: Interface ssl.root(SSL VPN interface): Bits sent | Cle: net.if.out[ifHCOutOctets.5] | Derniere valeur: 0
+ID: 69956 | Nom: Interface fortilink(): Bits sent | Cle: net.if.out[ifHCOutOctets.6] | Derniere valeur: 0
+ID: 69963 | Nom: Interface port1(): Speed | Cle: net.if.speed[ifHighSpeed.1] | Derniere valeur: 10000000000
+ID: 69958 | Nom: Interface port2(): Speed | Cle: net.if.speed[ifHighSpeed.2] | Derniere valeur: 10000000000
+ID: 69961 | Nom: Interface naf.root(): Speed | Cle: net.if.speed[ifHighSpeed.3] | Derniere valeur: 0
+ID: 69960 | Nom: Interface l2t.root(): Speed | Cle: net.if.speed[ifHighSpeed.4] | Derniere valeur: 0
+ID: 69959 | Nom: Interface ssl.root(SSL VPN interface): Speed | Cle: net.if.speed[ifHighSpeed.5] | Derniere valeur: 0
+ID: 69962 | Nom: Interface fortilink(): Speed | Cle: net.if.speed[ifHighSpeed.6] | Derniere valeur: 0
+ID: 69969 | Nom: Interface port1(): Operational status | Cle: net.if.status[ifOperStatus.1] | Derniere valeur: 1
+ID: 69964 | Nom: Interface port2(): Operational status | Cle: net.if.status[ifOperStatus.2] | Derniere valeur: 1
+ID: 69967 | Nom: Interface naf.root(): Operational status | Cle: net.if.status[ifOperStatus.3] | Derniere valeur: 1
+ID: 69966 | Nom: Interface l2t.root(): Operational status | Cle: net.if.status[ifOperStatus.4] | Derniere valeur: 1
+ID: 69965 | Nom: Interface ssl.root(SSL VPN interface): Operational status | Cle: net.if.status[ifOperStatus.5] | Derniere valeur: 1
+ID: 69968 | Nom: Interface fortilink(): Operational status | Cle: net.if.status[ifOperStatus.6] | Derniere valeur: 2
+ID: 69975 | Nom: Interface port1(): Interface type | Cle: net.if.type[ifType.1] | Derniere valeur: 6
+ID: 69970 | Nom: Interface port2(): Interface type | Cle: net.if.type[ifType.2] | Derniere valeur: 6
+ID: 69973 | Nom: Interface naf.root(): Interface type | Cle: net.if.type[ifType.3] | Derniere valeur: 131
+ID: 69972 | Nom: Interface l2t.root(): Interface type | Cle: net.if.type[ifType.4] | Derniere valeur: 131
+ID: 69971 | Nom: Interface ssl.root(SSL VPN interface): Interface type | Cle: net.if.type[ifType.5] | Derniere valeur: 131
+ID: 69974 | Nom: Interface fortilink(): Interface type | Cle: net.if.type[ifType.6] | Derniere valeur: 161
+ID: 69785 | Nom: SNMP walk network interfaces | Cle: net.if.walk | Derniere valeur: 
+ID: 69786 | Nom: IPv4 Active sessions | Cle: net.ipv4.sessions[fgSysSesCount.0] | Derniere valeur: 88
+ID: 69787 | Nom: SNMP walk SD-WAN health-checks | Cle: sdwan_health.walk | Derniere valeur: 
+ID: 69788 | Nom: SNMP traps (fallback) | Cle: snmptrap.fallback | Derniere valeur: 
+ID: 69789 | Nom: System contact details | Cle: system.contact[sysContact.0] | Derniere valeur: 
+ID: 69790 | Nom: Number of CPUs | Cle: system.cpu.num | Derniere valeur: 1
+ID: 69919 | Nom: CPU Core 1: Average system usage over 1min | Cle: system.cpu.usage[fgProcessorSysUsage.1] | Derniere valeur: 0
+ID: 69920 | Nom: CPU Core 1: Average usage over 1min | Cle: system.cpu.usage[fgProcessorUsage.1] | Derniere valeur: 1
+ID: 69921 | Nom: CPU Core 1: Average user usage over 1min | Cle: system.cpu.usage[fgProcessorUserUsage.1] | Derniere valeur: 0
+ID: 69791 | Nom: CPU utilization | Cle: system.cpu.util[fgSysCpuUsage.0] | Derniere valeur: 0
+ID: 69792 | Nom: SNMP walk CPU | Cle: system.cpu.walk | Derniere valeur: 
+ID: 69793 | Nom: System description | Cle: system.descr[sysDescr.0] | Derniere valeur: 
+ID: 69794 | Nom: Firmware version | Cle: system.hw.firmware | Derniere valeur: v7.4.11,build2878,260126 (GA.M)
+ID: 69795 | Nom: Hardware model name | Cle: system.hw.model | Derniere valeur: Fortinet Firewall FortiGate-VM64-KVM v7.4.11,build2878,260126 (GA.M)
+ID: 69796 | Nom: Hardware serial number | Cle: system.hw.serialnumber | Derniere valeur: FGVMEVUQR7UWKA1F
+ID: 69797 | Nom: System location | Cle: system.location[sysLocation.0] | Derniere valeur: 
+ID: 69798 | Nom: System name | Cle: system.name | Derniere valeur: FGVMEVUQR7UWKA1F
+ID: 69799 | Nom: System object ID | Cle: system.objectid[sysObjectID.0] | Derniere valeur: .1.3.6.1.4.1.12356.101.1.80001
+ID: 69800 | Nom: System uptime | Cle: system.uptime[fgSysUpTime.0] | Derniere valeur: 1515
+ID: 69900 | Nom: VDOM root: CPU usage | Cle: vdom.cpu.usage[fgVdEntCpuUsage.1] | Derniere valeur: 0
+ID: 69901 | Nom: VDOM root: HA member state | Cle: vdom.ha.state[fgVdEntHaState.1] | Derniere valeur: 3
+ID: 69902 | Nom: VDOM root: Memory usage | Cle: vdom.mem.usage[fgVdEntCpuUsage.1] | Derniere valeur: 66
+ID: 69903 | Nom: VDOM root: Operation mode | Cle: vdom.op_mode[fgVdEntOpMode.1] | Derniere valeur: 1
+ID: 69904 | Nom: VDOM root: Sessions rate | Cle: vdom.sessions.rate[fgVdEntSesRate.1] | Derniere valeur: 1
+ID: 69905 | Nom: VDOM root: Active sessions | Cle: vdom.sessions[fgVdEntSesCount.1] | Derniere valeur: 97
+ID: 69801 | Nom: SNMP walk virtual domain | Cle: vdom.walk | Derniere valeur: 
+ID: 69802 | Nom: Free disk space | Cle: vfs.fs.free | Derniere valeur: 0
+ID: 69803 | Nom: Free disk percentage | Cle: vfs.fs.pfree | Derniere valeur: 0
+ID: 69804 | Nom: Total disk space | Cle: vfs.fs.total[fgSysDiskCapacity.0] | Derniere valeur: 0
+ID: 69805 | Nom: Used disk space | Cle: vfs.fs.used[fgSysDiskUsage.0] | Derniere valeur: 0
+ID: 69806 | Nom: Available memory | Cle: vm.memory.available[fgSysMemFree.0] | Derniere valeur: 342993360
+ID: 69807 | Nom: Total memory | Cle: vm.memory.total[fgSysMemCapacity.0] | Derniere valeur: 1008804000
+ID: 69808 | Nom: Used memory | Cle: vm.memory.used[fgSysMemUsage.0] | Derniere valeur: 665810640
+ID: 69809 | Nom: Memory utilization | Cle: vm.memory.util[memoryUsedPercentage.0] | Derniere valeur: 66
+ID: 69810 | Nom: SSL VPN state | Cle: vpn.ssl.state[fgVpnSslState.0] | Derniere valeur: 1
+ID: 69811 | Nom: Active IPsec VPN tunnels | Cle: vpn.tunnel.active[fgVpnTunnelUpCount.0] | Derniere valeur: 0
+ID: 69812 | Nom: SNMP walk VPN tunnels | Cle: vpn.tunnel.walk | Derniere valeur: 
+ID: 69813 | Nom: Active SSL VPN users | Cle: vpn.users.count[fgVpnSslStatsLoginUsers.0] | Derniere valeur: 0
+ID: 69814 | Nom: SNMP walk wireless AP | Cle: wireless.ap.walk | Derniere valeur: 
+ID: 69815 | Nom: SNMP agent availability | Cle: zabbix[host,snmp,available] | Derniere valeur: 1
+
+=== switch 2hta (hostid: 10783) ===
+ID: 69976 | Nom: ICMP ping | Cle: icmpping | Derniere valeur: 1
+ID: 69977 | Nom: ICMP loss | Cle: icmppingloss | Derniere valeur: 0
+ID: 69978 | Nom: ICMP response time | Cle: icmppingsec | Derniere valeur: 0.0161
+ID: 69979 | Nom: Cisco IOS: SNMP walk EtherLike-MIB interfaces | Cle: net.if.duplex.walk | Derniere valeur: 
+ID: 70029 | Nom: Interface Vl1(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.10] | Derniere valeur: 0
+ID: 70034 | Nom: Interface Gi0/0(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.1] | Derniere valeur: 0
+ID: 70026 | Nom: Interface Gi0/1(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.2] | Derniere valeur: 0
+ID: 70031 | Nom: Interface Gi0/2(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.3] | Derniere valeur: 0
+ID: 70030 | Nom: Interface Gi0/3(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.4] | Derniere valeur: 0
+ID: 70027 | Nom: Interface Gi1/0(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.5] | Derniere valeur: 0
+ID: 70032 | Nom: Interface Gi1/1(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.6] | Derniere valeur: 0
+ID: 70033 | Nom: Interface Gi1/2(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.7] | Derniere valeur: 0
+ID: 70028 | Nom: Interface Gi1/3(): Inbound packets discarded | Cle: net.if.in.discards[ifInDiscards.8] | Derniere valeur: 0
+ID: 70038 | Nom: Interface Vl1(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.10] | Derniere valeur: 0
+ID: 70043 | Nom: Interface Gi0/0(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.1] | Derniere valeur: 0
+ID: 70035 | Nom: Interface Gi0/1(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.2] | Derniere valeur: 0
+ID: 70040 | Nom: Interface Gi0/2(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.3] | Derniere valeur: 0
+ID: 70039 | Nom: Interface Gi0/3(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.4] | Derniere valeur: 0
+ID: 70036 | Nom: Interface Gi1/0(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.5] | Derniere valeur: 0
+ID: 70041 | Nom: Interface Gi1/1(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.6] | Derniere valeur: 0
+ID: 70042 | Nom: Interface Gi1/2(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.7] | Derniere valeur: 0
+ID: 70037 | Nom: Interface Gi1/3(): Inbound packets with errors | Cle: net.if.in.errors[ifInErrors.8] | Derniere valeur: 0
+ID: 70047 | Nom: Interface Vl1(): Bits received | Cle: net.if.in[ifHCInOctets.10] | Derniere valeur: 1008
+ID: 70052 | Nom: Interface Gi0/0(): Bits received | Cle: net.if.in[ifHCInOctets.1] | Derniere valeur: 4688
+ID: 70044 | Nom: Interface Gi0/1(): Bits received | Cle: net.if.in[ifHCInOctets.2] | Derniere valeur: 0
+ID: 70049 | Nom: Interface Gi0/2(): Bits received | Cle: net.if.in[ifHCInOctets.3] | Derniere valeur: 0
+ID: 70048 | Nom: Interface Gi0/3(): Bits received | Cle: net.if.in[ifHCInOctets.4] | Derniere valeur: 0
+ID: 70045 | Nom: Interface Gi1/0(): Bits received | Cle: net.if.in[ifHCInOctets.5] | Derniere valeur: 0
+ID: 70050 | Nom: Interface Gi1/1(): Bits received | Cle: net.if.in[ifHCInOctets.6] | Derniere valeur: 0
+ID: 70051 | Nom: Interface Gi1/2(): Bits received | Cle: net.if.in[ifHCInOctets.7] | Derniere valeur: 4736
+ID: 70046 | Nom: Interface Gi1/3(): Bits received | Cle: net.if.in[ifHCInOctets.8] | Derniere valeur: 0
+ID: 70056 | Nom: Interface Vl1(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.10] | Derniere valeur: 0
+ID: 70061 | Nom: Interface Gi0/0(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.1] | Derniere valeur: 0
+ID: 70053 | Nom: Interface Gi0/1(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.2] | Derniere valeur: 0
+ID: 70058 | Nom: Interface Gi0/2(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.3] | Derniere valeur: 0
+ID: 70057 | Nom: Interface Gi0/3(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.4] | Derniere valeur: 0
+ID: 70054 | Nom: Interface Gi1/0(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.5] | Derniere valeur: 0
+ID: 70059 | Nom: Interface Gi1/1(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.6] | Derniere valeur: 0
+ID: 70060 | Nom: Interface Gi1/2(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.7] | Derniere valeur: 0
+ID: 70055 | Nom: Interface Gi1/3(): Outbound packets discarded | Cle: net.if.out.discards[ifOutDiscards.8] | Derniere valeur: 0
+ID: 70065 | Nom: Interface Vl1(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.10] | Derniere valeur: 0
+ID: 70070 | Nom: Interface Gi0/0(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.1] | Derniere valeur: 0
+ID: 70062 | Nom: Interface Gi0/1(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.2] | Derniere valeur: 0
+ID: 70067 | Nom: Interface Gi0/2(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.3] | Derniere valeur: 0
+ID: 70066 | Nom: Interface Gi0/3(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.4] | Derniere valeur: 0
+ID: 70063 | Nom: Interface Gi1/0(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.5] | Derniere valeur: 0
+ID: 70068 | Nom: Interface Gi1/1(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.6] | Derniere valeur: 0
+ID: 70069 | Nom: Interface Gi1/2(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.7] | Derniere valeur: 0
+ID: 70064 | Nom: Interface Gi1/3(): Outbound packets with errors | Cle: net.if.out.errors[ifOutErrors.8] | Derniere valeur: 0
+ID: 70074 | Nom: Interface Vl1(): Bits sent | Cle: net.if.out[ifHCOutOctets.10] | Derniere valeur: 1968
+ID: 70079 | Nom: Interface Gi0/0(): Bits sent | Cle: net.if.out[ifHCOutOctets.1] | Derniere valeur: 4184
+ID: 70071 | Nom: Interface Gi0/1(): Bits sent | Cle: net.if.out[ifHCOutOctets.2] | Derniere valeur: 464
+ID: 70076 | Nom: Interface Gi0/2(): Bits sent | Cle: net.if.out[ifHCOutOctets.3] | Derniere valeur: 464
+ID: 70075 | Nom: Interface Gi0/3(): Bits sent | Cle: net.if.out[ifHCOutOctets.4] | Derniere valeur: 464
+ID: 70072 | Nom: Interface Gi1/0(): Bits sent | Cle: net.if.out[ifHCOutOctets.5] | Derniere valeur: 464
+ID: 70077 | Nom: Interface Gi1/1(): Bits sent | Cle: net.if.out[ifHCOutOctets.6] | Derniere valeur: 464
+ID: 70078 | Nom: Interface Gi1/2(): Bits sent | Cle: net.if.out[ifHCOutOctets.7] | Derniere valeur: 6864
+ID: 70073 | Nom: Interface Gi1/3(): Bits sent | Cle: net.if.out[ifHCOutOctets.8] | Derniere valeur: 464
+ID: 70083 | Nom: Interface Vl1(): Speed | Cle: net.if.speed[ifHighSpeed.10] | Derniere valeur: 1000000000
+ID: 70088 | Nom: Interface Gi0/0(): Speed | Cle: net.if.speed[ifHighSpeed.1] | Derniere valeur: 1000000000
+ID: 70080 | Nom: Interface Gi0/1(): Speed | Cle: net.if.speed[ifHighSpeed.2] | Derniere valeur: 1000000000
+ID: 70085 | Nom: Interface Gi0/2(): Speed | Cle: net.if.speed[ifHighSpeed.3] | Derniere valeur: 1000000000
+ID: 70084 | Nom: Interface Gi0/3(): Speed | Cle: net.if.speed[ifHighSpeed.4] | Derniere valeur: 1000000000
+ID: 70081 | Nom: Interface Gi1/0(): Speed | Cle: net.if.speed[ifHighSpeed.5] | Derniere valeur: 1000000000
+ID: 70086 | Nom: Interface Gi1/1(): Speed | Cle: net.if.speed[ifHighSpeed.6] | Derniere valeur: 1000000000
+ID: 70087 | Nom: Interface Gi1/2(): Speed | Cle: net.if.speed[ifHighSpeed.7] | Derniere valeur: 1000000000
+ID: 70082 | Nom: Interface Gi1/3(): Speed | Cle: net.if.speed[ifHighSpeed.8] | Derniere valeur: 1000000000
+ID: 70092 | Nom: Interface Vl1(): Operational status | Cle: net.if.status[ifOperStatus.10] | Derniere valeur: 1
+ID: 70097 | Nom: Interface Gi0/0(): Operational status | Cle: net.if.status[ifOperStatus.1] | Derniere valeur: 1
+ID: 70089 | Nom: Interface Gi0/1(): Operational status | Cle: net.if.status[ifOperStatus.2] | Derniere valeur: 1
+ID: 70094 | Nom: Interface Gi0/2(): Operational status | Cle: net.if.status[ifOperStatus.3] | Derniere valeur: 1
+ID: 70093 | Nom: Interface Gi0/3(): Operational status | Cle: net.if.status[ifOperStatus.4] | Derniere valeur: 1
+ID: 70090 | Nom: Interface Gi1/0(): Operational status | Cle: net.if.status[ifOperStatus.5] | Derniere valeur: 1
+ID: 70095 | Nom: Interface Gi1/1(): Operational status | Cle: net.if.status[ifOperStatus.6] | Derniere valeur: 1
+ID: 70096 | Nom: Interface Gi1/2(): Operational status | Cle: net.if.status[ifOperStatus.7] | Derniere valeur: 1
+ID: 70091 | Nom: Interface Gi1/3(): Operational status | Cle: net.if.status[ifOperStatus.8] | Derniere valeur: 1
+ID: 70101 | Nom: Interface Vl1(): Interface type | Cle: net.if.type[ifType.10] | Derniere valeur: 53
+ID: 70106 | Nom: Interface Gi0/0(): Interface type | Cle: net.if.type[ifType.1] | Derniere valeur: 6
+ID: 70098 | Nom: Interface Gi0/1(): Interface type | Cle: net.if.type[ifType.2] | Derniere valeur: 6
+ID: 70103 | Nom: Interface Gi0/2(): Interface type | Cle: net.if.type[ifType.3] | Derniere valeur: 6
+ID: 70102 | Nom: Interface Gi0/3(): Interface type | Cle: net.if.type[ifType.4] | Derniere valeur: 6
+ID: 70099 | Nom: Interface Gi1/0(): Interface type | Cle: net.if.type[ifType.5] | Derniere valeur: 6
+ID: 70104 | Nom: Interface Gi1/1(): Interface type | Cle: net.if.type[ifType.6] | Derniere valeur: 6
+ID: 70105 | Nom: Interface Gi1/2(): Interface type | Cle: net.if.type[ifType.7] | Derniere valeur: 6
+ID: 70100 | Nom: Interface Gi1/3(): Interface type | Cle: net.if.type[ifType.8] | Derniere valeur: 6
+ID: 69980 | Nom: Cisco IOS: SNMP walk network interfaces | Cle: net.if.walk | Derniere valeur: 
+ID: 69981 | Nom: Cisco IOS: SNMP walk fans | Cle: sensor.fans.walk | Derniere valeur: 
+ID: 69982 | Nom: Cisco IOS: SNMP walk PSUs | Cle: sensor.psu.walk | Derniere valeur: 
+ID: 69983 | Nom: Cisco IOS: SNMP walk temperature sensors | Cle: sensor.temp.walk | Derniere valeur: 
+ID: 69984 | Nom: SNMP traps (fallback) | Cle: snmptrap.fallback | Derniere valeur: 
+ID: 69985 | Nom: System contact details | Cle: system.contact[sysContact.0] | Derniere valeur: 
+ID: 69986 | Nom: Cisco IOS: SNMP walk system CPUs | Cle: system.cpu.walk | Derniere valeur: 
+ID: 69987 | Nom: System description | Cle: system.descr[sysDescr.0] | Derniere valeur: Cisco IOS Software, vios_l2 Software (vios_l2-ADVENTERPRISEK9-M), Experimental Version 15.2(20200924:215240) [sweickge-sep24-2020-l2iol-release 135]
+Copyright (c) 1986-2020 by Cisco Systems, Inc.
+Compiled Tue 29-Sep-20 11:53 by sweickge
+ID: 69988 | Nom: Hardware model name | Cle: system.hw.model | Derniere valeur: 
+ID: 69989 | Nom: Hardware serial number | Cle: system.hw.serialnumber | Derniere valeur: 
+ID: 69990 | Nom: Cisco IOS: SNMP walk entity serial numbers | Cle: system.hw.serialnumber.walk | Derniere valeur: 
+ID: 69991 | Nom: Uptime (hardware) | Cle: system.hw.uptime[hrSystemUptime.0] | Derniere valeur: 0
+ID: 69992 | Nom: System location | Cle: system.location[sysLocation.0] | Derniere valeur: 
+ID: 69993 | Nom: System name | Cle: system.name | Derniere valeur: Switch
+ID: 69994 | Nom: Uptime (network) | Cle: system.net.uptime[sysUpTime.0] | Derniere valeur: 1472
+ID: 69995 | Nom: System object ID | Cle: system.objectid[sysObjectID.0] | Derniere valeur: .1.3.6.1.4.1.9.1.1227
+ID: 69996 | Nom: Operating system | Cle: system.sw.os[sysDescr.0] | Derniere valeur: 
+ID: 69997 | Nom: Cisco IOS: SNMP walk memory | Cle: vm.memory.walk | Derniere valeur: 
+ID: 69998 | Nom: SNMP agent availability | Cle: zabbix[host,snmp,available] | Derniere valeur: 1
+
+=== Winserver 2hta (hostid: 10784) ===
+ID: 70107 | Nom: Host name of Zabbix agent running | Cle: agent.hostname | Derniere valeur: Winserver 2hta
+ID: 70108 | Nom: Zabbix agent ping | Cle: agent.ping | Derniere valeur: 1
+ID: 70109 | Nom: Version of Zabbix agent running | Cle: agent.version | Derniere valeur: 6.0.46
+ID: 70602 | Nom: IA-AnomalyScore | Cle: ia.anomaly.score | Derniere valeur: 1
+ID: 70168 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Inbound packets discarded | Cle: net.if.in["{2523F545-554E-44BA-9326-684149241DC5}",dropped] | Derniere valeur: 0
+ID: 70169 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Inbound packets with errors | Cle: net.if.in["{2523F545-554E-44BA-9326-684149241DC5}",errors] | Derniere valeur: 0
+ID: 70170 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Bits received | Cle: net.if.in["{2523F545-554E-44BA-9326-684149241DC5}"] | Derniere valeur: 896
+ID: 70171 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Outbound packets discarded | Cle: net.if.out["{2523F545-554E-44BA-9326-684149241DC5}",dropped] | Derniere valeur: 0
+ID: 70172 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Outbound packets with errors | Cle: net.if.out["{2523F545-554E-44BA-9326-684149241DC5}",errors] | Derniere valeur: 0
+ID: 70173 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Bits sent | Cle: net.if.out["{2523F545-554E-44BA-9326-684149241DC5}"] | Derniere valeur: 304
+ID: 70174 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Speed | Cle: net.if.speed["{2523F545-554E-44BA-9326-684149241DC5}"] | Derniere valeur: 1000000000
+ID: 70175 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Operational status | Cle: net.if.status["{2523F545-554E-44BA-9326-684149241DC5}"] | Derniere valeur: 2
+ID: 70176 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Interface type | Cle: net.if.type["{2523F545-554E-44BA-9326-684149241DC5}"] | Derniere valeur: 0
+ID: 70110 | Nom: Cache bytes | Cle: perf_counter_en["\Memory\Cache Bytes"] | Derniere valeur: 26734592
+ID: 70111 | Nom: Free system page table entries | Cle: perf_counter_en["\Memory\Free System Page Table Entries"] | Derniere valeur: 12309467
+ID: 70112 | Nom: Memory page faults per second | Cle: perf_counter_en["\Memory\Page Faults/sec"] | Derniere valeur: 428.852183
+ID: 70113 | Nom: Memory pages per second | Cle: perf_counter_en["\Memory\Pages/sec"] | Derniere valeur: 0
+ID: 70114 | Nom: Memory pool non-paged | Cle: perf_counter_en["\Memory\Pool Nonpaged Bytes"] | Derniere valeur: 55017472
+ID: 70115 | Nom: Used swap space in % | Cle: perf_counter_en["\Paging file(_Total)\% Usage"] | Derniere valeur: 0
+ID: 70177 | Nom: 0 C:: Disk utilization by idle time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\% Idle Time",60] | Derniere valeur: 0.1396129999999971
+ID: 70178 | Nom: 0 C:: Average disk read queue length | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk Read Queue Length",60] | Derniere valeur: 0
+ID: 70181 | Nom: 0 C:: Average disk write queue length | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk Write Queue Length",60] | Derniere valeur: 0.001382
+ID: 70179 | Nom: 0 C:: Disk read request avg waiting time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk sec/Read",60] | Derniere valeur: 0
+ID: 70180 | Nom: 0 C:: Disk write request avg waiting time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk sec/Write",60] | Derniere valeur: 0.00047
+ID: 70182 | Nom: 0 C:: Disk average queue size (avgqu-sz) | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Current Disk Queue Length",60] | Derniere valeur: 0
+ID: 70183 | Nom: 0 C:: Disk read rate | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Disk Reads/sec",60] | Derniere valeur: 0
+ID: 70184 | Nom: 0 C:: Disk write rate | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Disk Writes/sec",60] | Derniere valeur: 0.50817
+ID: 70116 | Nom: CPU DPC time | Cle: perf_counter_en["\Processor Information(_total)\% DPC Time"] | Derniere valeur: 0.769116
+ID: 70117 | Nom: CPU interrupt time | Cle: perf_counter_en["\Processor Information(_total)\% Interrupt Time"] | Derniere valeur: 0
+ID: 70118 | Nom: CPU privileged time | Cle: perf_counter_en["\Processor Information(_total)\% Privileged Time"] | Derniere valeur: 47.66118
+ID: 70119 | Nom: CPU user time | Cle: perf_counter_en["\Processor Information(_total)\% User Time"] | Derniere valeur: 6.158316
+ID: 70120 | Nom: Context switches per second | Cle: perf_counter_en["\System\Context Switches/sec"] | Derniere valeur: 196.838335
+ID: 70121 | Nom: CPU queue length | Cle: perf_counter_en["\System\Processor Queue Length"] | Derniere valeur: 0
+ID: 70122 | Nom: Number of threads | Cle: perf_counter_en["\System\Threads"] | Derniere valeur: 645
+ID: 70123 | Nom: Number of processes | Cle: proc.num[] | Derniere valeur: 36
+ID: 70562 | Nom: State of service "ADWS" (Active Directory Web Services) | Cle: service.info["ADWS",state] | Derniere valeur: 0
+ID: 70185 | Nom: State of service "BFE" (Base Filtering Engine) | Cle: service.info["BFE",state] | Derniere valeur: 0
+ID: 70186 | Nom: State of service "BrokerInfrastructure" (Background Tasks Infrastructure Service) | Cle: service.info["BrokerInfrastructure",state] | Derniere valeur: 0
+ID: 70187 | Nom: State of service "CoreMessagingRegistrar" (CoreMessaging) | Cle: service.info["CoreMessagingRegistrar",state] | Derniere valeur: 0
+ID: 70188 | Nom: State of service "CryptSvc" (Cryptographic Services) | Cle: service.info["CryptSvc",state] | Derniere valeur: 0
+ID: 70564 | Nom: State of service "DFSR" (DFS Replication) | Cle: service.info["DFSR",state] | Derniere valeur: 0
+ID: 70191 | Nom: State of service "DHCPServer" (DHCP Server) | Cle: service.info["DHCPServer",state] | Derniere valeur: 0
+ID: 70193 | Nom: State of service "DNS" (DNS Server) | Cle: service.info["DNS",state] | Derniere valeur: 0
+ID: 70195 | Nom: State of service "DPS" (Diagnostic Policy Service) | Cle: service.info["DPS",state] | Derniere valeur: 0
+ID: 70189 | Nom: State of service "DcomLaunch" (DCOM Server Process Launcher) | Cle: service.info["DcomLaunch",state] | Derniere valeur: 0
+ID: 70563 | Nom: State of service "Dfs" (DFS Namespace) | Cle: service.info["Dfs",state] | Derniere valeur: 0
+ID: 70190 | Nom: State of service "Dhcp" (DHCP Client) | Cle: service.info["Dhcp",state] | Derniere valeur: 0
+ID: 70192 | Nom: State of service "DiagTrack" (Connected User Experiences and Telemetry) | Cle: service.info["DiagTrack",state] | Derniere valeur: 0
+ID: 70194 | Nom: State of service "Dnscache" (DNS Client) | Cle: service.info["Dnscache",state] | Derniere valeur: 0
+ID: 70196 | Nom: State of service "EventLog" (Windows Event Log) | Cle: service.info["EventLog",state] | Derniere valeur: 0
+ID: 70197 | Nom: State of service "EventSystem" (COM+ Event System) | Cle: service.info["EventSystem",state] | Derniere valeur: 0
+ID: 70198 | Nom: State of service "FontCache" (Windows Font Cache Service) | Cle: service.info["FontCache",state] | Derniere valeur: 0
+ID: 70599 | Nom: State of service "GoogleUpdaterInternalService152.0.7933.0" (Google Updater Internal Service (GoogleUpdaterInternalService152.0.7933.0)) | Cle: service.info["GoogleUpdaterInternalService152.0.7933.0",state] | Derniere valeur: 6
+ID: 70601 | Nom: State of service "GoogleUpdaterService152.0.7933.0" (Google Updater Service (GoogleUpdaterService152.0.7933.0)) | Cle: service.info["GoogleUpdaterService152.0.7933.0",state] | Derniere valeur: 6
+ID: 70201 | Nom: State of service "IKEEXT" (IKE and AuthIP IPsec Keying Modules) | Cle: service.info["IKEEXT",state] | Derniere valeur: 0
+ID: 70565 | Nom: State of service "IsmServ" (Intersite Messaging) | Cle: service.info["IsmServ",state] | Derniere valeur: 0
+ID: 70566 | Nom: State of service "Kdc" (Kerberos Key Distribution Center) | Cle: service.info["Kdc",state] | Derniere valeur: 0
+ID: 70205 | Nom: State of service "LSM" (Local Session Manager) | Cle: service.info["LSM",state] | Derniere valeur: 0
+ID: 70203 | Nom: State of service "LanmanServer" (Server) | Cle: service.info["LanmanServer",state] | Derniere valeur: 0
+ID: 70204 | Nom: State of service "LanmanWorkstation" (Workstation) | Cle: service.info["LanmanWorkstation",state] | Derniere valeur: 0
+ID: 70207 | Nom: State of service "MSDTC" (Distributed Transaction Coordinator) | Cle: service.info["MSDTC",state] | Derniere valeur: 0
+ID: 70206 | Nom: State of service "MpsSvc" (Windows Firewall) | Cle: service.info["MpsSvc",state] | Derniere valeur: 0
+ID: 70568 | Nom: State of service "NTDS" (Active Directory Domain Services) | Cle: service.info["NTDS",state] | Derniere valeur: 0
+ID: 70567 | Nom: State of service "Netlogon" (Netlogon) | Cle: service.info["Netlogon",state] | Derniere valeur: 0
+ID: 70208 | Nom: State of service "NlaSvc" (Network Location Awareness) | Cle: service.info["NlaSvc",state] | Derniere valeur: 0
+ID: 70210 | Nom: State of service "PcaSvc" (Program Compatibility Assistant Service) | Cle: service.info["PcaSvc",state] | Derniere valeur: 0
+ID: 70211 | Nom: State of service "Power" (Power) | Cle: service.info["Power",state] | Derniere valeur: 0
+ID: 70212 | Nom: State of service "ProfSvc" (User Profile Service) | Cle: service.info["ProfSvc",state] | Derniere valeur: 0
+ID: 70213 | Nom: State of service "RpcEptMapper" (RPC Endpoint Mapper) | Cle: service.info["RpcEptMapper",state] | Derniere valeur: 0
+ID: 70214 | Nom: State of service "RpcSs" (Remote Procedure Call (RPC)) | Cle: service.info["RpcSs",state] | Derniere valeur: 0
+ID: 70217 | Nom: State of service "SENS" (System Event Notification Service) | Cle: service.info["SENS",state] | Derniere valeur: 0
+ID: 70215 | Nom: State of service "SamSs" (Security Accounts Manager) | Cle: service.info["SamSs",state] | Derniere valeur: 0
+ID: 70216 | Nom: State of service "Schedule" (Task Scheduler) | Cle: service.info["Schedule",state] | Derniere valeur: 0
+ID: 70218 | Nom: State of service "Spooler" (Print Spooler) | Cle: service.info["Spooler",state] | Derniere valeur: 0
+ID: 70219 | Nom: State of service "SystemEventsBroker" (System Events Broker) | Cle: service.info["SystemEventsBroker",state] | Derniere valeur: 0
+ID: 70220 | Nom: State of service "Themes" (Themes) | Cle: service.info["Themes",state] | Derniere valeur: 0
+ID: 70222 | Nom: State of service "UALSVC" (User Access Logging Service) | Cle: service.info["UALSVC",state] | Derniere valeur: 0
+ID: 70223 | Nom: State of service "UserManager" (User Manager) | Cle: service.info["UserManager",state] | Derniere valeur: 0
+ID: 70224 | Nom: State of service "W32Time" (Windows Time) | Cle: service.info["W32Time",state] | Derniere valeur: 0
+ID: 70225 | Nom: State of service "Wcmsvc" (Windows Connection Manager) | Cle: service.info["Wcmsvc",state] | Derniere valeur: 0
+ID: 70226 | Nom: State of service "WinDefend" (Windows Defender Service) | Cle: service.info["WinDefend",state] | Derniere valeur: 0
+ID: 70228 | Nom: State of service "WinRM" (Windows Remote Management (WS-Management)) | Cle: service.info["WinRM",state] | Derniere valeur: 0
+ID: 70227 | Nom: State of service "Winmgmt" (Windows Management Instrumentation) | Cle: service.info["Winmgmt",state] | Derniere valeur: 0
+ID: 70229 | Nom: State of service "WpnService" (Windows Push Notifications System Service) | Cle: service.info["WpnService",state] | Derniere valeur: 0
+ID: 70230 | Nom: State of service "Zabbix Agent" (Zabbix Agent) | Cle: service.info["Zabbix Agent",state] | Derniere valeur: 0
+ID: 70202 | Nom: State of service "iphlpsvc" (IP Helper) | Cle: service.info["iphlpsvc",state] | Derniere valeur: 0
+ID: 70209 | Nom: State of service "nsi" (Network Store Interface Service) | Cle: service.info["nsi",state] | Derniere valeur: 0
+ID: 70597 | Nom: DHCP Service Status | Cle: service.info[DHCPServer,state] | Derniere valeur: 0
+ID: 70596 | Nom: DNS Service Status | Cle: service.info[DNS,state] | Derniere valeur: 0
+ID: 70598 | Nom: AD DS Service Status | Cle: service.info[NTDS,state] | Derniere valeur: 0
+ID: 70124 | Nom: CPU utilization | Cle: system.cpu.util | Derniere valeur: 53.035213
+ID: 70125 | Nom: System name | Cle: system.hostname | Derniere valeur: WINSERVER
+ID: 70126 | Nom: System local time | Cle: system.localtime | Derniere valeur: 1785166786
+ID: 70127 | Nom: Operating system architecture | Cle: system.sw.arch | Derniere valeur: x64
+ID: 70128 | Nom: Operating system | Cle: system.sw.os | Derniere valeur: 
+ID: 70129 | Nom: Free swap space | Cle: system.swap.free | Derniere valeur: 1073741824
+ID: 70140 | Nom: Free swap space in % | Cle: system.swap.pfree | Derniere valeur: 100
+ID: 70130 | Nom: Total swap space | Cle: system.swap.size[,total] | Derniere valeur: 1073741824
+ID: 70131 | Nom: System description | Cle: system.uname | Derniere valeur: Windows WINSERVER 10.0.14393 Microsoft Windows Server 2016 Standard x64
+ID: 70132 | Nom: Uptime | Cle: system.uptime | Derniere valeur: 1220
+ID: 70235 | Nom: FS [(C:)]: Space: Available | Cle: vfs.fs.dependent.size[C:,free] | Derniere valeur: 48780009472
+ID: 70234 | Nom: FS [(C:)]: Space: Used, in % | Cle: vfs.fs.dependent.size[C:,pused] | Derniere valeur: 23.659711
+ID: 70233 | Nom: FS [(C:)]: Space: Total | Cle: vfs.fs.dependent.size[C:,total] | Derniere valeur: 63898120192
+ID: 70232 | Nom: FS [(C:)]: Space: Used | Cle: vfs.fs.dependent.size[C:,used] | Derniere valeur: 15118110720
+ID: 70231 | Nom: FS [(C:)]: Get data | Cle: vfs.fs.dependent[C:,data] | Derniere valeur: {"fsname":"C:","fslabel":"","bytes":{"used":15118110720,"free":48780009472,"total":63898120192,"pused":23.659711,"pfree":76.340289},"fsdrivetype":"fixed","fstype":"NTFS"}
+ID: 70133 | Nom: Get filesystems | Cle: vfs.fs.get | Derniere valeur: 
+ID: 70134 | Nom: Total memory | Cle: vm.memory.size[total] | Derniere valeur: 6391566336
+ID: 70135 | Nom: Used memory | Cle: vm.memory.size[used] | Derniere valeur: 1179881472
+ID: 70136 | Nom: Memory utilization | Cle: vm.memory.util | Derniere valeur: 18.45997381509458
+ID: 70137 | Nom: Number of cores | Cle: wmi.get[root/cimv2,"Select NumberOfLogicalProcessors from Win32_ComputerSystem"] | Derniere valeur: 2
+ID: 70138 | Nom: Windows: Network interfaces WMI get | Cle: wmi.getall[root\cimv2,"select Name,Description,NetConnectionID,Speed,AdapterTypeId,NetConnectionStatus,GUID from win32_networkadapter where PhysicalAdapter=True and NetConnectionStatus>0"] | Derniere valeur: 
+ID: 70139 | Nom: Zabbix agent availability | Cle: zabbix[host,agent,available] | Derniere valeur: 0
+
+=== PC1-Win10 2hta (hostid: 10785) ===
+ID: 70237 | Nom: Host name of Zabbix agent running | Cle: agent.hostname | Derniere valeur: PC1-Win10 2hta
+ID: 70238 | Nom: Zabbix agent ping | Cle: agent.ping | Derniere valeur: 1
+ID: 70239 | Nom: Version of Zabbix agent running | Cle: agent.version | Derniere valeur: 7.4.4
+ID: 70298 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Inbound packets discarded | Cle: net.if.in["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}",dropped] | Derniere valeur: 0
+ID: 70299 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Inbound packets with errors | Cle: net.if.in["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}",errors] | Derniere valeur: 0
+ID: 70300 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Bits received | Cle: net.if.in["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 0
+ID: 70301 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Outbound packets discarded | Cle: net.if.out["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}",dropped] | Derniere valeur: 0
+ID: 70302 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Outbound packets with errors | Cle: net.if.out["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}",errors] | Derniere valeur: 0
+ID: 70303 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Bits sent | Cle: net.if.out["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 0
+ID: 70304 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Speed | Cle: net.if.speed["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 1000000000
+ID: 70305 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Operational status | Cle: net.if.status["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 2
+ID: 70306 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Interface type | Cle: net.if.type["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 0
+ID: 70240 | Nom: Cache bytes | Cle: perf_counter_en["\Memory\Cache Bytes"] | Derniere valeur: 17973248
+ID: 70241 | Nom: Free system page table entries | Cle: perf_counter_en["\Memory\Free System Page Table Entries"] | Derniere valeur: 12305645
+ID: 70242 | Nom: Memory page faults per second | Cle: perf_counter_en["\Memory\Page Faults/sec"] | Derniere valeur: 1288.155366
+ID: 70243 | Nom: Memory pages per second | Cle: perf_counter_en["\Memory\Pages/sec"] | Derniere valeur: 0
+ID: 70244 | Nom: Memory pool non-paged | Cle: perf_counter_en["\Memory\Pool Nonpaged Bytes"] | Derniere valeur: 37269504
+ID: 70245 | Nom: Used swap space in % | Cle: perf_counter_en["\Paging file(_Total)\% Usage"] | Derniere valeur: 1.218895
+ID: 70307 | Nom: 0 C:: Disk utilization by idle time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\% Idle Time",60] | Derniere valeur: 7.385403999999994
+ID: 70308 | Nom: 0 C:: Average disk read queue length | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk Read Queue Length",60] | Derniere valeur: 0.007595
+ID: 70311 | Nom: 0 C:: Average disk write queue length | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk Write Queue Length",60] | Derniere valeur: 0.024077
+ID: 70309 | Nom: 0 C:: Disk read request avg waiting time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk sec/Read",60] | Derniere valeur: 0.000247
+ID: 70310 | Nom: 0 C:: Disk write request avg waiting time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk sec/Write",60] | Derniere valeur: 0.003502
+ID: 70312 | Nom: 0 C:: Disk average queue size (avgqu-sz) | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Current Disk Queue Length",60] | Derniere valeur: 0
+ID: 70313 | Nom: 0 C:: Disk read rate | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Disk Reads/sec",60] | Derniere valeur: 0
+ID: 70314 | Nom: 0 C:: Disk write rate | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Disk Writes/sec",60] | Derniere valeur: 44.415532
+ID: 70246 | Nom: CPU DPC time | Cle: perf_counter_en["\Processor Information(_total)\% DPC Time"] | Derniere valeur: 1.538449
+ID: 70247 | Nom: CPU interrupt time | Cle: perf_counter_en["\Processor Information(_total)\% Interrupt Time"] | Derniere valeur: 0
+ID: 70248 | Nom: CPU privileged time | Cle: perf_counter_en["\Processor Information(_total)\% Privileged Time"] | Derniere valeur: 32.871821
+ID: 70249 | Nom: CPU user time | Cle: perf_counter_en["\Processor Information(_total)\% User Time"] | Derniere valeur: 1.538449
+ID: 70250 | Nom: Context switches per second | Cle: perf_counter_en["\System\Context Switches/sec"] | Derniere valeur: 143.759338
+ID: 70251 | Nom: CPU queue length | Cle: perf_counter_en["\System\Processor Queue Length"] | Derniere valeur: 0
+ID: 70252 | Nom: Number of threads | Cle: perf_counter_en["\System\Threads"] | Derniere valeur: 1169
+ID: 70253 | Nom: Number of processes | Cle: proc.num[] | Derniere valeur: 57
+ID: 70315 | Nom: State of service "AudioEndpointBuilder" (Windows Audio Endpoint Builder) | Cle: service.info["AudioEndpointBuilder",state] | Derniere valeur: 0
+ID: 70316 | Nom: State of service "Audiosrv" (Windows Audio) | Cle: service.info["Audiosrv",state] | Derniere valeur: 0
+ID: 70317 | Nom: State of service "BFE" (Base Filtering Engine) | Cle: service.info["BFE",state] | Derniere valeur: 0
+ID: 70318 | Nom: State of service "BrokerInfrastructure" (Background Tasks Infrastructure Service) | Cle: service.info["BrokerInfrastructure",state] | Derniere valeur: 0
+ID: 70319 | Nom: State of service "CoreMessagingRegistrar" (CoreMessaging) | Cle: service.info["CoreMessagingRegistrar",state] | Derniere valeur: 0
+ID: 70320 | Nom: State of service "CryptSvc" (Cryptographic Services) | Cle: service.info["CryptSvc",state] | Derniere valeur: 0
+ID: 70326 | Nom: State of service "DPS" (Diagnostic Policy Service) | Cle: service.info["DPS",state] | Derniere valeur: 0
+ID: 70321 | Nom: State of service "DcomLaunch" (DCOM Server Process Launcher) | Cle: service.info["DcomLaunch",state] | Derniere valeur: 0
+ID: 70322 | Nom: State of service "Dhcp" (DHCP Client) | Cle: service.info["Dhcp",state] | Derniere valeur: 0
+ID: 70323 | Nom: State of service "DiagTrack" (Connected User Experiences and Telemetry) | Cle: service.info["DiagTrack",state] | Derniere valeur: 0
+ID: 70324 | Nom: State of service "Dnscache" (DNS Client) | Cle: service.info["Dnscache",state] | Derniere valeur: 0
+ID: 70327 | Nom: State of service "EventLog" (Windows Event Log) | Cle: service.info["EventLog",state] | Derniere valeur: 0
+ID: 70328 | Nom: State of service "EventSystem" (COM+ Event System) | Cle: service.info["EventSystem",state] | Derniere valeur: 0
+ID: 70329 | Nom: State of service "FontCache" (Windows Font Cache Service) | Cle: service.info["FontCache",state] | Derniere valeur: 0
+ID: 70330 | Nom: State of service "IKEEXT" (IKE and AuthIP IPsec Keying Modules) | Cle: service.info["IKEEXT",state] | Derniere valeur: 0
+ID: 70334 | Nom: State of service "LSM" (Local Session Manager) | Cle: service.info["LSM",state] | Derniere valeur: 0
+ID: 70332 | Nom: State of service "LanmanServer" (Server) | Cle: service.info["LanmanServer",state] | Derniere valeur: 0
+ID: 70333 | Nom: State of service "LanmanWorkstation" (Workstation) | Cle: service.info["LanmanWorkstation",state] | Derniere valeur: 0
+ID: 70335 | Nom: State of service "MpsSvc" (Windows Firewall) | Cle: service.info["MpsSvc",state] | Derniere valeur: 0
+ID: 70595 | Nom: State of service "Netlogon" (Netlogon) | Cle: service.info["Netlogon",state] | Derniere valeur: 0
+ID: 70336 | Nom: State of service "NlaSvc" (Network Location Awareness) | Cle: service.info["NlaSvc",state] | Derniere valeur: 0
+ID: 70338 | Nom: State of service "PcaSvc" (Program Compatibility Assistant Service) | Cle: service.info["PcaSvc",state] | Derniere valeur: 0
+ID: 70339 | Nom: State of service "Power" (Power) | Cle: service.info["Power",state] | Derniere valeur: 0
+ID: 70340 | Nom: State of service "ProfSvc" (User Profile Service) | Cle: service.info["ProfSvc",state] | Derniere valeur: 0
+ID: 70341 | Nom: State of service "RpcEptMapper" (RPC Endpoint Mapper) | Cle: service.info["RpcEptMapper",state] | Derniere valeur: 0
+ID: 70342 | Nom: State of service "RpcSs" (Remote Procedure Call (RPC)) | Cle: service.info["RpcSs",state] | Derniere valeur: 0
+ID: 70345 | Nom: State of service "SENS" (System Event Notification Service) | Cle: service.info["SENS",state] | Derniere valeur: 0
+ID: 70343 | Nom: State of service "SamSs" (Security Accounts Manager) | Cle: service.info["SamSs",state] | Derniere valeur: 0
+ID: 70344 | Nom: State of service "Schedule" (Task Scheduler) | Cle: service.info["Schedule",state] | Derniere valeur: 0
+ID: 70346 | Nom: State of service "Spooler" (Print Spooler) | Cle: service.info["Spooler",state] | Derniere valeur: 0
+ID: 70347 | Nom: State of service "SysMain" (Superfetch) | Cle: service.info["SysMain",state] | Derniere valeur: 0
+ID: 70348 | Nom: State of service "SystemEventsBroker" (System Events Broker) | Cle: service.info["SystemEventsBroker",state] | Derniere valeur: 0
+ID: 70349 | Nom: State of service "Themes" (Themes) | Cle: service.info["Themes",state] | Derniere valeur: 0
+ID: 70350 | Nom: State of service "TrkWks" (Distributed Link Tracking Client) | Cle: service.info["TrkWks",state] | Derniere valeur: 0
+ID: 70351 | Nom: State of service "UserManager" (User Manager) | Cle: service.info["UserManager",state] | Derniere valeur: 0
+ID: 70357 | Nom: State of service "WSearch" (Windows Search) | Cle: service.info["WSearch",state] | Derniere valeur: 0
+ID: 70352 | Nom: State of service "Wcmsvc" (Windows Connection Manager) | Cle: service.info["Wcmsvc",state] | Derniere valeur: 0
+ID: 70353 | Nom: State of service "WinDefend" (Windows Defender Service) | Cle: service.info["WinDefend",state] | Derniere valeur: 0
+ID: 70354 | Nom: State of service "Winmgmt" (Windows Management Instrumentation) | Cle: service.info["Winmgmt",state] | Derniere valeur: 0
+ID: 70355 | Nom: State of service "WpnService" (Windows Push Notifications System Service) | Cle: service.info["WpnService",state] | Derniere valeur: 0
+ID: 70358 | Nom: State of service "Zabbix Agent" (Zabbix Agent) | Cle: service.info["Zabbix Agent",state] | Derniere valeur: 0
+ID: 70325 | Nom: State of service "dot3svc" (Wired AutoConfig) | Cle: service.info["dot3svc",state] | Derniere valeur: 0
+ID: 70331 | Nom: State of service "iphlpsvc" (IP Helper) | Cle: service.info["iphlpsvc",state] | Derniere valeur: 0
+ID: 70337 | Nom: State of service "nsi" (Network Store Interface Service) | Cle: service.info["nsi",state] | Derniere valeur: 0
+ID: 70356 | Nom: State of service "wscsvc" (Security Center) | Cle: service.info["wscsvc",state] | Derniere valeur: 0
+ID: 70254 | Nom: CPU utilization | Cle: system.cpu.util | Derniere valeur: 53.558031
+ID: 70255 | Nom: System name | Cle: system.hostname | Derniere valeur: DESKTOP-W10
+ID: 70256 | Nom: System local time | Cle: system.localtime | Derniere valeur: 1785192970
+ID: 70257 | Nom: Operating system architecture | Cle: system.sw.arch | Derniere valeur: x64
+ID: 70258 | Nom: Operating system | Cle: system.sw.os | Derniere valeur: Windows 10 Pro 14393.0.amd64fre.rs1_release.160715-1616 Build 14393.0
+ID: 70259 | Nom: Free swap space | Cle: system.swap.free | Derniere valeur: 1789853690
+ID: 70270 | Nom: Free swap space in % | Cle: system.swap.pfree | Derniere valeur: 98.781105
+ID: 70260 | Nom: Total swap space | Cle: system.swap.size[,total] | Derniere valeur: 1811939328
+ID: 70261 | Nom: System description | Cle: system.uname | Derniere valeur: Windows DESKTOP-W10 10.0.14393 Microsoft Windows 10 Pro x64
+ID: 70262 | Nom: Uptime | Cle: system.uptime | Derniere valeur: 297
+ID: 70363 | Nom: FS [(C:)]: Space: Available | Cle: vfs.fs.dependent.size[C:,free] | Derniere valeur: 27380879360
+ID: 70362 | Nom: FS [(C:)]: Space: Used, in % | Cle: vfs.fs.dependent.size[C:,pused] | Derniere valeur: 35.457897
+ID: 70361 | Nom: FS [(C:)]: Space: Total | Cle: vfs.fs.dependent.size[C:,total] | Derniere valeur: 42423283712
+ID: 70360 | Nom: FS [(C:)]: Space: Used | Cle: vfs.fs.dependent.size[C:,used] | Derniere valeur: 15042404352
+ID: 70359 | Nom: FS [(C:)]: Get data | Cle: vfs.fs.dependent[C:,data] | Derniere valeur: {"fsname":"C:","fslabel":"","bytes":{"used":15042404352,"free":27380879360,"total":42423283712,"pused":35.457897,"pfree":64.542103},"fsdrivetype":"fixed","fstype":"NTFS"}
+ID: 70263 | Nom: Get filesystems | Cle: vfs.fs.get | Derniere valeur: 
+ID: 70264 | Nom: Total memory | Cle: vm.memory.size[total] | Derniere valeur: 1073188864
+ID: 70265 | Nom: Used memory | Cle: vm.memory.size[used] | Derniere valeur: 736890880
+ID: 70266 | Nom: Memory utilization | Cle: vm.memory.util | Derniere valeur: 68.66367185860027
+ID: 70267 | Nom: Number of cores | Cle: wmi.get[root/cimv2,"Select NumberOfLogicalProcessors from Win32_ComputerSystem"] | Derniere valeur: 1
+ID: 70268 | Nom: Windows: Network interfaces WMI get | Cle: wmi.getall[root\cimv2,"select Name,Description,NetConnectionID,Speed,AdapterTypeId,NetConnectionStatus,GUID from win32_networkadapter where PhysicalAdapter=True and NetConnectionStatus>0"] | Derniere valeur: 
+ID: 70269 | Nom: Zabbix agent availability | Cle: zabbix[host,agent,available] | Derniere valeur: 0
+
+=== PC2-Win10 2hta (hostid: 10786) ===
+ID: 70364 | Nom: Host name of Zabbix agent running | Cle: agent.hostname | Derniere valeur: 
+ID: 70365 | Nom: Zabbix agent ping | Cle: agent.ping | Derniere valeur: 0
+ID: 70366 | Nom: Version of Zabbix agent running | Cle: agent.version | Derniere valeur: 
+ID: 70433 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Inbound packets discarded | Cle: net.if.in["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}",dropped] | Derniere valeur: 0
+ID: 70434 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Inbound packets with errors | Cle: net.if.in["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}",errors] | Derniere valeur: 0
+ID: 70435 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Bits received | Cle: net.if.in["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 0
+ID: 70436 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Outbound packets discarded | Cle: net.if.out["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}",dropped] | Derniere valeur: 0
+ID: 70437 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Outbound packets with errors | Cle: net.if.out["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}",errors] | Derniere valeur: 0
+ID: 70438 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Bits sent | Cle: net.if.out["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 0
+ID: 70439 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Speed | Cle: net.if.speed["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 0
+ID: 70440 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Operational status | Cle: net.if.status["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 0
+ID: 70441 | Nom: Interface Intel(R) PRO/1000 MT Network Connection(Ethernet): Interface type | Cle: net.if.type["{4BA35664-DD43-4549-AB3E-F9B5EFCE8F25}"] | Derniere valeur: 0
+ID: 70367 | Nom: Cache bytes | Cle: perf_counter_en["\Memory\Cache Bytes"] | Derniere valeur: 0
+ID: 70368 | Nom: Free system page table entries | Cle: perf_counter_en["\Memory\Free System Page Table Entries"] | Derniere valeur: 0
+ID: 70369 | Nom: Memory page faults per second | Cle: perf_counter_en["\Memory\Page Faults/sec"] | Derniere valeur: 0
+ID: 70370 | Nom: Memory pages per second | Cle: perf_counter_en["\Memory\Pages/sec"] | Derniere valeur: 0
+ID: 70371 | Nom: Memory pool non-paged | Cle: perf_counter_en["\Memory\Pool Nonpaged Bytes"] | Derniere valeur: 0
+ID: 70372 | Nom: Used swap space in % | Cle: perf_counter_en["\Paging file(_Total)\% Usage"] | Derniere valeur: 0
+ID: 70425 | Nom: 0 C:: Disk utilization by idle time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\% Idle Time",60] | Derniere valeur: 0
+ID: 70426 | Nom: 0 C:: Average disk read queue length | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk Read Queue Length",60] | Derniere valeur: 0
+ID: 70429 | Nom: 0 C:: Average disk write queue length | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk Write Queue Length",60] | Derniere valeur: 0
+ID: 70427 | Nom: 0 C:: Disk read request avg waiting time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk sec/Read",60] | Derniere valeur: 0
+ID: 70428 | Nom: 0 C:: Disk write request avg waiting time | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Avg. Disk sec/Write",60] | Derniere valeur: 0
+ID: 70430 | Nom: 0 C:: Disk average queue size (avgqu-sz) | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Current Disk Queue Length",60] | Derniere valeur: 0
+ID: 70431 | Nom: 0 C:: Disk read rate | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Disk Reads/sec",60] | Derniere valeur: 0
+ID: 70432 | Nom: 0 C:: Disk write rate | Cle: perf_counter_en["\PhysicalDisk(0 C:)\Disk Writes/sec",60] | Derniere valeur: 0
+ID: 70373 | Nom: CPU DPC time | Cle: perf_counter_en["\Processor Information(_total)\% DPC Time"] | Derniere valeur: 0
+ID: 70374 | Nom: CPU interrupt time | Cle: perf_counter_en["\Processor Information(_total)\% Interrupt Time"] | Derniere valeur: 0
+ID: 70375 | Nom: CPU privileged time | Cle: perf_counter_en["\Processor Information(_total)\% Privileged Time"] | Derniere valeur: 0
+ID: 70376 | Nom: CPU user time | Cle: perf_counter_en["\Processor Information(_total)\% User Time"] | Derniere valeur: 0
+ID: 70377 | Nom: Context switches per second | Cle: perf_counter_en["\System\Context Switches/sec"] | Derniere valeur: 0
+ID: 70378 | Nom: CPU queue length | Cle: perf_counter_en["\System\Processor Queue Length"] | Derniere valeur: 0
+ID: 70379 | Nom: Number of threads | Cle: perf_counter_en["\System\Threads"] | Derniere valeur: 0
+ID: 70380 | Nom: Number of processes | Cle: proc.num[] | Derniere valeur: 0
+ID: 70447 | Nom: State of service "AudioEndpointBuilder" (Windows Audio Endpoint Builder) | Cle: service.info["AudioEndpointBuilder",state] | Derniere valeur: 0
+ID: 70448 | Nom: State of service "Audiosrv" (Windows Audio) | Cle: service.info["Audiosrv",state] | Derniere valeur: 0
+ID: 70449 | Nom: State of service "BFE" (Base Filtering Engine) | Cle: service.info["BFE",state] | Derniere valeur: 0
+ID: 70450 | Nom: State of service "BrokerInfrastructure" (Background Tasks Infrastructure Service) | Cle: service.info["BrokerInfrastructure",state] | Derniere valeur: 0
+ID: 70451 | Nom: State of service "CoreMessagingRegistrar" (CoreMessaging) | Cle: service.info["CoreMessagingRegistrar",state] | Derniere valeur: 0
+ID: 70452 | Nom: State of service "CryptSvc" (Cryptographic Services) | Cle: service.info["CryptSvc",state] | Derniere valeur: 0
+ID: 70458 | Nom: State of service "DPS" (Diagnostic Policy Service) | Cle: service.info["DPS",state] | Derniere valeur: 0
+ID: 70453 | Nom: State of service "DcomLaunch" (DCOM Server Process Launcher) | Cle: service.info["DcomLaunch",state] | Derniere valeur: 0
+ID: 70454 | Nom: State of service "Dhcp" (DHCP Client) | Cle: service.info["Dhcp",state] | Derniere valeur: 0
+ID: 70455 | Nom: State of service "DiagTrack" (Connected User Experiences and Telemetry) | Cle: service.info["DiagTrack",state] | Derniere valeur: 0
+ID: 70456 | Nom: State of service "Dnscache" (DNS Client) | Cle: service.info["Dnscache",state] | Derniere valeur: 0
+ID: 70459 | Nom: State of service "EventLog" (Windows Event Log) | Cle: service.info["EventLog",state] | Derniere valeur: 0
+ID: 70460 | Nom: State of service "EventSystem" (COM+ Event System) | Cle: service.info["EventSystem",state] | Derniere valeur: 0
+ID: 70461 | Nom: State of service "FontCache" (Windows Font Cache Service) | Cle: service.info["FontCache",state] | Derniere valeur: 0
+ID: 70462 | Nom: State of service "IKEEXT" (IKE and AuthIP IPsec Keying Modules) | Cle: service.info["IKEEXT",state] | Derniere valeur: 0
+ID: 70466 | Nom: State of service "LSM" (Local Session Manager) | Cle: service.info["LSM",state] | Derniere valeur: 0
+ID: 70464 | Nom: State of service "LanmanServer" (Server) | Cle: service.info["LanmanServer",state] | Derniere valeur: 0
+ID: 70465 | Nom: State of service "LanmanWorkstation" (Workstation) | Cle: service.info["LanmanWorkstation",state] | Derniere valeur: 0
+ID: 70467 | Nom: State of service "MpsSvc" (Windows Firewall) | Cle: service.info["MpsSvc",state] | Derniere valeur: 0
+ID: 70600 | Nom: State of service "Netlogon" (Netlogon) | Cle: service.info["Netlogon",state] | Derniere valeur: 0
+ID: 70468 | Nom: State of service "NlaSvc" (Network Location Awareness) | Cle: service.info["NlaSvc",state] | Derniere valeur: 0
+ID: 70470 | Nom: State of service "PcaSvc" (Program Compatibility Assistant Service) | Cle: service.info["PcaSvc",state] | Derniere valeur: 0
+ID: 70471 | Nom: State of service "Power" (Power) | Cle: service.info["Power",state] | Derniere valeur: 0
+ID: 70472 | Nom: State of service "ProfSvc" (User Profile Service) | Cle: service.info["ProfSvc",state] | Derniere valeur: 0
+ID: 70473 | Nom: State of service "RpcEptMapper" (RPC Endpoint Mapper) | Cle: service.info["RpcEptMapper",state] | Derniere valeur: 0
+ID: 70474 | Nom: State of service "RpcSs" (Remote Procedure Call (RPC)) | Cle: service.info["RpcSs",state] | Derniere valeur: 0
+ID: 70477 | Nom: State of service "SENS" (System Event Notification Service) | Cle: service.info["SENS",state] | Derniere valeur: 0
+ID: 70475 | Nom: State of service "SamSs" (Security Accounts Manager) | Cle: service.info["SamSs",state] | Derniere valeur: 0
+ID: 70476 | Nom: State of service "Schedule" (Task Scheduler) | Cle: service.info["Schedule",state] | Derniere valeur: 0
+ID: 70478 | Nom: State of service "Spooler" (Print Spooler) | Cle: service.info["Spooler",state] | Derniere valeur: 0
+ID: 70479 | Nom: State of service "SysMain" (Superfetch) | Cle: service.info["SysMain",state] | Derniere valeur: 0
+ID: 70480 | Nom: State of service "SystemEventsBroker" (System Events Broker) | Cle: service.info["SystemEventsBroker",state] | Derniere valeur: 0
+ID: 70481 | Nom: State of service "Themes" (Themes) | Cle: service.info["Themes",state] | Derniere valeur: 0
+ID: 70482 | Nom: State of service "TrkWks" (Distributed Link Tracking Client) | Cle: service.info["TrkWks",state] | Derniere valeur: 0
+ID: 70483 | Nom: State of service "UserManager" (User Manager) | Cle: service.info["UserManager",state] | Derniere valeur: 0
+ID: 70489 | Nom: State of service "WSearch" (Windows Search) | Cle: service.info["WSearch",state] | Derniere valeur: 0
+ID: 70484 | Nom: State of service "Wcmsvc" (Windows Connection Manager) | Cle: service.info["Wcmsvc",state] | Derniere valeur: 0
+ID: 70485 | Nom: State of service "WinDefend" (Windows Defender Service) | Cle: service.info["WinDefend",state] | Derniere valeur: 0
+ID: 70486 | Nom: State of service "Winmgmt" (Windows Management Instrumentation) | Cle: service.info["Winmgmt",state] | Derniere valeur: 0
+ID: 70487 | Nom: State of service "WpnService" (Windows Push Notifications System Service) | Cle: service.info["WpnService",state] | Derniere valeur: 0
+ID: 70490 | Nom: State of service "Zabbix Agent" (Zabbix Agent) | Cle: service.info["Zabbix Agent",state] | Derniere valeur: 0
+ID: 70457 | Nom: State of service "dot3svc" (Wired AutoConfig) | Cle: service.info["dot3svc",state] | Derniere valeur: 0
+ID: 70463 | Nom: State of service "iphlpsvc" (IP Helper) | Cle: service.info["iphlpsvc",state] | Derniere valeur: 0
+ID: 70469 | Nom: State of service "nsi" (Network Store Interface Service) | Cle: service.info["nsi",state] | Derniere valeur: 0
+ID: 70488 | Nom: State of service "wscsvc" (Security Center) | Cle: service.info["wscsvc",state] | Derniere valeur: 0
+ID: 70381 | Nom: CPU utilization | Cle: system.cpu.util | Derniere valeur: 0
+ID: 70382 | Nom: System name | Cle: system.hostname | Derniere valeur: 
+ID: 70383 | Nom: System local time | Cle: system.localtime | Derniere valeur: 0
+ID: 70384 | Nom: Operating system architecture | Cle: system.sw.arch | Derniere valeur: 
+ID: 70385 | Nom: Operating system | Cle: system.sw.os | Derniere valeur: 
+ID: 70386 | Nom: Free swap space | Cle: system.swap.free | Derniere valeur: 1744605180
+ID: 70397 | Nom: Free swap space in % | Cle: system.swap.pfree | Derniere valeur: 0
+ID: 70387 | Nom: Total swap space | Cle: system.swap.size[,total] | Derniere valeur: 0
+ID: 70388 | Nom: System description | Cle: system.uname | Derniere valeur: 
+ID: 70389 | Nom: Uptime | Cle: system.uptime | Derniere valeur: 0
+ID: 70446 | Nom: FS [(C:)]: Space: Available | Cle: vfs.fs.dependent.size[C:,free] | Derniere valeur: 0
+ID: 70445 | Nom: FS [(C:)]: Space: Used, in % | Cle: vfs.fs.dependent.size[C:,pused] | Derniere valeur: 0
+ID: 70444 | Nom: FS [(C:)]: Space: Total | Cle: vfs.fs.dependent.size[C:,total] | Derniere valeur: 0
+ID: 70443 | Nom: FS [(C:)]: Space: Used | Cle: vfs.fs.dependent.size[C:,used] | Derniere valeur: 0
+ID: 70442 | Nom: FS [(C:)]: Get data | Cle: vfs.fs.dependent[C:,data] | Derniere valeur: 
+ID: 70390 | Nom: Get filesystems | Cle: vfs.fs.get | Derniere valeur: 
+ID: 70391 | Nom: Total memory | Cle: vm.memory.size[total] | Derniere valeur: 0
+ID: 70392 | Nom: Used memory | Cle: vm.memory.size[used] | Derniere valeur: 0
+ID: 70393 | Nom: Memory utilization | Cle: vm.memory.util | Derniere valeur: 60.986836330049734
+ID: 70394 | Nom: Number of cores | Cle: wmi.get[root/cimv2,"Select NumberOfLogicalProcessors from Win32_ComputerSystem"] | Derniere valeur: 0
+ID: 70395 | Nom: Windows: Network interfaces WMI get | Cle: wmi.getall[root\cimv2,"select Name,Description,NetConnectionID,Speed,AdapterTypeId,NetConnectionStatus,GUID from win32_networkadapter where PhysicalAdapter=True and NetConnectionStatus>0"] | Derniere valeur: 
+ID: 70396 | Nom: Zabbix agent availability | Cle: zabbix[host,agent,available] | Derniere valeur: 0
+
+=== linuxClient-2hta (hostid: 10787) ===
+ID: 70491 | Nom: Host name of Zabbix agent running | Cle: agent.hostname | Derniere valeur: lunuxClient-2hta
+ID: 70492 | Nom: Zabbix agent ping | Cle: agent.ping | Derniere valeur: 1
+ID: 70493 | Nom: Version of Zabbix agent running | Cle: agent.version | Derniere valeur: 7.4.12
+ID: 70494 | Nom: Maximum number of open file descriptors | Cle: kernel.maxfiles | Derniere valeur: 9223372036854775807
+ID: 70495 | Nom: Maximum number of processes | Cle: kernel.maxproc | Derniere valeur: 4194304
+ID: 70577 | Nom: Interface ens3: Inbound packets discarded | Cle: net.if.in["ens3",dropped] | Derniere valeur: 0
+ID: 70578 | Nom: Interface ens3: Inbound packets with errors | Cle: net.if.in["ens3",errors] | Derniere valeur: 0
+ID: 70579 | Nom: Interface ens3: Bits received | Cle: net.if.in["ens3"] | Derniere valeur: 3696
+ID: 70580 | Nom: Interface ens3: Outbound packets discarded | Cle: net.if.out["ens3",dropped] | Derniere valeur: 0
+ID: 70581 | Nom: Interface ens3: Outbound packets with errors | Cle: net.if.out["ens3",errors] | Derniere valeur: 0
+ID: 70582 | Nom: Interface ens3: Bits sent | Cle: net.if.out["ens3"] | Derniere valeur: 4888
+ID: 70496 | Nom: Number of processes | Cle: proc.num | Derniere valeur: 179
+ID: 70497 | Nom: Number of running processes | Cle: proc.num[,,run] | Derniere valeur: 1
+ID: 70498 | Nom: System boot time | Cle: system.boottime | Derniere valeur: 1785166804
+ID: 70499 | Nom: Interrupts per second | Cle: system.cpu.intr | Derniere valeur: 496.33067744640476
+ID: 70500 | Nom: Load average (15m avg) | Cle: system.cpu.load[all,avg15] | Derniere valeur: 0.31
+ID: 70501 | Nom: Load average (1m avg) | Cle: system.cpu.load[all,avg1] | Derniere valeur: 0.36
+ID: 70502 | Nom: Load average (5m avg) | Cle: system.cpu.load[all,avg5] | Derniere valeur: 0.53
+ID: 70503 | Nom: Number of CPUs | Cle: system.cpu.num | Derniere valeur: 2
+ID: 70504 | Nom: Context switches per second | Cle: system.cpu.switches | Derniere valeur: 692.0032944755723
+ID: 70532 | Nom: CPU utilization | Cle: system.cpu.util | Derniere valeur: 13.588346000000001
+ID: 70505 | Nom: CPU guest time | Cle: system.cpu.util[,guest] | Derniere valeur: 0
+ID: 70506 | Nom: CPU guest nice time | Cle: system.cpu.util[,guest_nice] | Derniere valeur: 0
+ID: 70507 | Nom: CPU idle time | Cle: system.cpu.util[,idle] | Derniere valeur: 86.411654
+ID: 70508 | Nom: CPU interrupt time | Cle: system.cpu.util[,interrupt] | Derniere valeur: 0
+ID: 70509 | Nom: CPU iowait time | Cle: system.cpu.util[,iowait] | Derniere valeur: 0.153348
+ID: 70510 | Nom: CPU nice time | Cle: system.cpu.util[,nice] | Derniere valeur: 0
+ID: 70511 | Nom: CPU softirq time | Cle: system.cpu.util[,softirq] | Derniere valeur: 0.068085
+ID: 70512 | Nom: CPU steal time | Cle: system.cpu.util[,steal] | Derniere valeur: 0.996253
+ID: 70513 | Nom: CPU system time | Cle: system.cpu.util[,system] | Derniere valeur: 3.536128
+ID: 70514 | Nom: CPU user time | Cle: system.cpu.util[,user] | Derniere valeur: 7.492329
+ID: 70515 | Nom: System name | Cle: system.hostname | Derniere valeur: user1
+ID: 70516 | Nom: System local time | Cle: system.localtime | Derniere valeur: 1785167235
+ID: 70517 | Nom: Operating system architecture | Cle: system.sw.arch | Derniere valeur: x86_64
+ID: 70518 | Nom: Operating system | Cle: system.sw.os | Derniere valeur: Linux version 5.11.0-17-generic (buildd@lcy01-amd64-002) (gcc (Ubuntu 10.3.0-1ubuntu1) 10.3.0, GNU ld (GNU Binutils for Ubuntu) 2.36.1) #18-Ubuntu SMP Thu May 6 20:10:11 UTC 2021
+ID: 70519 | Nom: Number of installed packages | Cle: system.sw.packages.get | Derniere valeur: 1525
+ID: 70520 | Nom: Free swap space | Cle: system.swap.size[,free] | Derniere valeur: 518856704
+ID: 70521 | Nom: Free swap space in % | Cle: system.swap.size[,pfree] | Derniere valeur: 99.745663
+ID: 70522 | Nom: Total swap space | Cle: system.swap.size[,total] | Derniere valeur: 520179712
+ID: 70523 | Nom: System description | Cle: system.uname | Derniere valeur: Linux user1 5.11.0-17-generic #18-Ubuntu SMP Thu May 6 20:10:11 UTC 2021 x86_64
+ID: 70524 | Nom: System uptime | Cle: system.uptime | Derniere valeur: 470
+ID: 70525 | Nom: Number of logged in users | Cle: system.users.num | Derniere valeur: 0
+ID: 70594 | Nom: vda: Disk average queue size (avgqu-sz) | Cle: vfs.dev.queue_size[vda] | Derniere valeur: 0.009168651818079113
+ID: 70586 | Nom: vda: Disk read request avg waiting time (r_await) | Cle: vfs.dev.read.await[vda] | Derniere valeur: 3.979591836734694
+ID: 70593 | Nom: vda: Disk read rate | Cle: vfs.dev.read.rate[vda] | Derniere valeur: 0.8168435256106846
+ID: 70592 | Nom: vda: Disk read time (rate) | Cle: vfs.dev.read.time.rate[vda] | Derniere valeur: 0.0032507038264098674
+ID: 70591 | Nom: vda: Disk utilization | Cle: vfs.dev.util[vda] | Derniere valeur: 0.6734791517279931
+ID: 70587 | Nom: vda: Disk write request avg waiting time (w_await) | Cle: vfs.dev.write.await[vda] | Derniere valeur: 2.441176470588235
+ID: 70590 | Nom: vda: Disk write rate | Cle: vfs.dev.write.rate[vda] | Derniere valeur: 2.2671575404704716
+ID: 70589 | Nom: vda: Disk write time (rate) | Cle: vfs.dev.write.time.rate[vda] | Derniere valeur: 0.00553453164291321
+ID: 70526 | Nom: Checksum of /etc/passwd | Cle: vfs.file.cksum[/etc/passwd,sha256] | Derniere valeur: 7c0183f0ceb2116f57fe5ca90db138f9a8cf9c1039fb1aab0d75b412a3d2fc73
+ID: 70583 | Nom: Interface ens3: Operational status | Cle: vfs.file.contents["/sys/class/net/ens3/operstate"] | Derniere valeur: 6
+ID: 70584 | Nom: Interface ens3: Speed | Cle: vfs.file.contents["/sys/class/net/ens3/speed"] | Derniere valeur: 0
+ID: 70585 | Nom: Interface ens3: Interface type | Cle: vfs.file.contents["/sys/class/net/ens3/type"] | Derniere valeur: 1
+ID: 70588 | Nom: vda: Get stats | Cle: vfs.file.contents[/sys/block/vda/stat] | Derniere valeur: 
+ID: 70576 | Nom: FS [/]: Inodes: Free, in % | Cle: vfs.fs.dependent.inode[/,pfree] | Derniere valeur: 73.145549
+ID: 70575 | Nom: FS [/]: Space: Available | Cle: vfs.fs.dependent.size[/,free] | Derniere valeur: 3323957248
+ID: 70574 | Nom: FS [/]: Space: Used, in % | Cle: vfs.fs.dependent.size[/,pused] | Derniere valeur: 68.178806
+ID: 70573 | Nom: FS [/]: Space: Total | Cle: vfs.fs.dependent.size[/,total] | Derniere valeur: 11026014208
+ID: 70572 | Nom: FS [/]: Space: Used | Cle: vfs.fs.dependent.size[/,used] | Derniere valeur: 7121776640
+ID: 70570 | Nom: FS [/]: Get data | Cle: vfs.fs.dependent[/,data] | Derniere valeur: {"fsname":"/","options":"rw,relatime,errors=remount-ro","bytes":{"used":7121776640,"free":3323957248,"total":11026014208,"pused":68.178806,"pfree":31.821194},"fstype":"ext4","inodes":{"used":184793,"free":503335,"total":688128,"pused":26.854451,"pfree":73.145549}}
+ID: 70571 | Nom: FS [/]: Option: Read-only | Cle: vfs.fs.dependent[/,readonly] | Derniere valeur: 0
+ID: 70527 | Nom: Get filesystems | Cle: vfs.fs.get | Derniere valeur: 
+ID: 70528 | Nom: Available memory | Cle: vm.memory.size[available] | Derniere valeur: 443695104
+ID: 70529 | Nom: Available memory in % | Cle: vm.memory.size[pavailable] | Derniere valeur: 43.53666
+ID: 70530 | Nom: Total memory | Cle: vm.memory.size[total] | Derniere valeur: 1019129856
+ID: 70533 | Nom: Memory utilization | Cle: vm.memory.utilization | Derniere valeur: 56.46334
+ID: 70531 | Nom: Zabbix agent availability | Cle: zabbix[host,agent,available] | Derniere valeur: 0
