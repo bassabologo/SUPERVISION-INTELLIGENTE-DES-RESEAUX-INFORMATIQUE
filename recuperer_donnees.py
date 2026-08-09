@@ -12,7 +12,7 @@ headers = {"Content-Type": "application/json-rpc", "Authorization": f"Bearer {ZA
 host_key = sys.argv[1]
 config = HOSTS[host_key]
 time_till = int(datetime.now().timestamp())
-time_from = int((datetime.now() - timedelta(days=7)).timestamp())
+time_from = int((datetime.now() - timedelta(days=3)).timestamp())
 all_data = []
 
 for itemid, (name, htype) in config["items"].items():

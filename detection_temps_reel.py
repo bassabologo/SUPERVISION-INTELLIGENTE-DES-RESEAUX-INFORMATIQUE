@@ -61,5 +61,5 @@ if __name__ == "__main__":
         print(f"--- Cycle {datetime.now()} ---")
         for host_key, config in HOSTS.items():
             process_host(host_key, config)
-        print(f"--- Fin de cycle, prochaine verification dans 5 min ---\n")
-        time.sleep(30)
+        print(f"--- Fin de cycle, prochaine verification dans 15s ---\n")
+        time.sleep(15)
